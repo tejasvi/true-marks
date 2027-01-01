@@ -1,0 +1,64 @@
+Elaboration of Attack/VacModels.lean and Attack/VacText.lean (2026-12-31T23:17Z and 23:18Z)
+
+What they are: the independent reader's Lean evidence for ATTACK_STATEMENT.md (one level up). Not part of the statement and
+not in any lean_lib of lakefile.toml (its globs are NetSem.+, NetSem2.+, TM.+).
+
+Sources (sha256):
+6f590adf5240e69f2ecb2837e8fb5e3250ea2dac3ac75c451b14dda207a2fcad  Attack/VacModels.lean
+378e0c0e0b77e5244c574160c8bce83170487ee849b4d41ef3afc49280d21deb  Attack/VacText.lean
+7d10f516e1f5869ac8361c551492ffa9eecf1c5f1111fe37c3d8f4078a311d21  TM/Statement.lean (version 0.3)
+
+Toolchain leanprover/lean4:v4.35.0-rc3, Mathlib c55e6e786f49471c72fbddbec5415808896aec1e (prebuilt module files), as the
+statement. TM/Statement.lean version 0.3 was compiled fresh from a copy whose sha256 is the one above (compiled module
+sha256 7009c766777834db0e6ff188d1696af02476c3a1b346e86b2c00a3fd70bc41fa); the four NetSem modules are the compiled files of
+the statement's own build of the copied sources (COPIED.sha256). One lean process per file, one after the other, in a scope
+capped at 12 GiB:
+  lean -DmaxHeartbeats=400000 VacModels.lean
+  lean -DmaxHeartbeats=400000 VacText.lean
+with LEAN_PATH = Mathlib and its packages, then the folder of the five compiled statement modules.
+
+Complete output of VacModels.lean (exit code 0; no error, no warning, no sorry):
+
+'Vac.kernelRules_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.kernelRules_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.machine_rules_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.draw_canTake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.modelK_rowLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.single_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vac.sound_of_meaning_is_check' does not depend on any axioms
+
+Complete output of VacText.lean (exit code 0, 6 s; no error, no warning, no sorry; every theorem by `decide`):
+
+'VacText.shape' does not depend on any axioms
+'VacText.line_72' does not depend on any axioms
+'VacText.records' does not depend on any axioms
+
+Reading note: in Lean 4.35, `#print axioms` takes the axiom lists that the imported compiled files stored; every imported
+file of this project was compiled from the sources named above.
+
+The theorems of VacModels.lean:
+- kernelRules_model (base) (host) : TM.KernelRules (modelK base) base host. Version 0.3's kernel rules (contract v3 with the
+  norm constant 10^-6, Tmax = Pmax = 4096, the host's shapes and norm lengths, and EqRowsW) have a model, for every host and
+  every rotary base. modelK: nearest rounding of the exact value for add, mul, lin, rms and rope; +0 for an exact zero sum
+  (add_pz); SiLU 0 strictly between -128 and 128, 0 at or below -128, the identity at or above 128; hard-max attention (the
+  value of a position at or before p with the largest score). modelK_ok3 proves Kernel.Ok3 for every m0, Tmax, Pmax, Ws, Ns.
+- kernelRules_nonempty : ∃ K, TM.KernelRules K base host.
+- machine_rules_nonempty : ∃ S K, SamplerRules S T0 ∧ KernelRules K base host (the statement's rnSampler and modelK): one
+  sampler and one kernel meet all the machine rules at once.
+- draw_canTake: a token drawn by inverse transform sampling (u >= 0) from rnSampler's probabilities at a temperature of the
+  claim satisfies CanTake (rule S0 for the model sampler, from the statement's draws_ne_zero).
+- modelK_rowLocal: the model also has the joint paper's row locality (an output depends only on its own weight row).
+- single_correct: the compiler that accepts exactly one rule system R (returning c) meets Compiler.Correct as soon as R and c
+  meet ByName, DefinesOnce, the look-up property and the gate property; so Compiler.Correct is no stronger than these four
+  obligations for one rule system and one compiled file.
+- sound_of_meaning_is_check: a rule system whose meaning is "the checker says YES" is sound, whatever its checker does.
+
+The theorems of VacText.lean, on one text of 89 tokens of Qwen3-4B (ids of alphabet.json): 32 ordinary tokens; a given
+(\n x = 2021 MARK GIVEN); an approved product (\n d = x * 2 = 4042 MARK YES); a refused false sum (\n e = d + 1 = 4040
+MARK NO); a MARK directly after that verdict (MARK NO); the refused name defined again (\n e = d + 1 = 4043 MARK YES):
+- shape: Shape holds (89 tokens, the first new token at position 40);
+- new_positions: the new tokens stand at 40, 41, 55, 56, 70, 71, 72, 73, 87, 88;
+- line_40, line_55, line_70, line_87: the line of each mark is the break token in front and the tokens after it (rule A);
+- line_72: the line of the MARK after the NO holds the earlier MARK and the NO (so a checker of FORMAT.md refuses it);
+- records, records_70, records_87: the records are exactly the given, the product and the second definition of e, in this
+  order; the two NO make none, and before the second definition of e the refused first one has left no record.

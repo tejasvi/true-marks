@@ -1,0 +1,26 @@
+The files of the frozen final tree (records/FINAL_TREE_20270101T0742Z.sha256, sha256 80cd5d438e487ccd4a442dc3447e6bc020ab01ac9d6370c268aad9050230db70) that belong only to the library part: the copied library Chip/ and the bridge and corollary modules TM/Lib32Bridge, TM/Lib32Norm, TM/Lib32Unit, TM/MainLib32; newline bytes counted in each.
+script: count_lib32_part.py (sha256 eed9a0ef226368ef2979a74cd6ac7853a55e0b37eaeb902f110cbac8cc12cddd)
+
+Chip/Arith.lean                          lines     441
+Chip/ArithModel.lean                     lines     276
+Chip/FloatHead.lean                      lines     223
+Chip/Form.lean                           lines     165
+Chip/Gates.lean                          lines     256
+Chip/Heads.lean                          lines     200
+Chip/Ids.lean                            lines     291
+Chip/Lib32.lean                          lines     116
+Chip/LibBlock.lean                       lines     417
+Chip/LibBlockRange.lean                  lines      29
+Chip/LibOp.lean                          lines     231
+Chip/LibRange.lean                       lines     326
+Chip/LibSum.lean                         lines     458
+Chip/LibUnit16.lean                      lines     161
+Chip/Nodes.lean                          lines     442
+Chip/Raw.lean                            lines     213
+Chip/Sem.lean                            lines     353
+Chip/Table.lean                          lines     102
+TM/Lib32Bridge.lean                      lines     602
+TM/Lib32Norm.lean                        lines     875
+TM/Lib32Unit.lean                        lines     255
+TM/MainLib32.lean                        lines     116
+library part: files 22 lines 6548

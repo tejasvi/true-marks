@@ -1,0 +1,15 @@
+LEAN_PAR replay start 2027-01-01T14:30:15Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 8; at most 8 at once, caps adding up to at most 200 GiB; default cap 12 GiB; second run at 40 GiB
+replay TM.Parse.Sem.Regime rc 0 wall 21 s cap 12G peak 6.30G
+replay TM.MainReal rc 0 wall 99 s cap 40G peak 18.28G
+replay TM.Parse.Slot.Inst9a rc 0 wall 254 s cap 12G peak 9.49G
+replay TM.Parse.Slot.Inst8a rc 0 wall 291 s cap 12G peak 9.48G
+replay TM.Parse.Sem.DMC.F9_01 rc 0 wall 485 s cap 10G peak 11.01G
+replay TM.Parse.Sem.DMC.F9_02 rc 0 wall 498 s cap 10G peak 11.03G
+replay TM.Parse.Sem.DMC.F8_04 rc 0 wall 499 s cap 10G peak 10.97G
+replay TM.Parse.Sem.DMC.F8_03 rc 0 wall 528 s cap 10G peak 10.98G
+replay: modules 8, rc 0: 8, not 0 or skipped: 0
+replay failed or skipped: none
+replay ran with more than 12 GiB: TM.MainReal (40G)
+LEAN_PAR replay end 2027-01-01T14:39:03Z

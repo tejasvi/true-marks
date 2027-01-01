@@ -1,0 +1,16 @@
+# true-marks file: 15 added layers (0..14) + 36 public layers (15..50); mark factor 1.25
+# MARK output row 151669 = bf16(1.25 x row 83399), nearest, ties to even; row sha256 8a1f96889d80fda0f6582d6b6298becea1e823b7acc943ead1e1b3fb7dca22ec
+# v2: tokenizer_config.json with "chat_template" set to the text of chat_template.jinja (sha256 af7767316549a9da56c769995b9b259f6b258d7de3f80abf29a2850b6146d47f, 5160 bytes); nothing else changed
+# derived from the v1 MANIFEST.sha256 (sha256 7e361448bc11237ea5184c4d899e5e7fccf6c1ab4d0a804696f792801190aa2a)
+dfc9ce2bd55e184e58b0cd2f4cea1106e5979fb2dbc12bb4a549b07344298f83  BUILD_INPUTS.sha256
+f5a398f48a9a6335c808d849b420c01f5ff6652b437d84f99134fd2dbfe0dd6a  TENSORS.sha256
+10a057bbe3bf4e964d6d2f3c1a67c06fdc418ff50e45a166431a8640c54dc54f  config.json
+2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  generation_config.json
+8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  merges.txt
+06e6db1b361373a7f31835ca698aa665d54087103eff087bf86f7cd3cf7788d1  model-00001-of-00003.safetensors
+e2f4db395d664de60ccadbe5645cf056f65763f70d8d04e987b34f94d8a20e69  model-00002-of-00003.safetensors
+76b84c6b312e44403ab7f9f13b5619aa95f52c7e69996090c9e5ae50060d2640  model-00003-of-00003.safetensors
+ea9c8430ff2c446a7eefc78fee493e09c36ffcce2e1aa9651fe48c5876515d51  model.safetensors.index.json
+b6c8f3d0d12a929ac950c0404ddd2cb8c05705b6c8067c97c5abb011de9b576a  tokenizer.json
+a6734e713798c49d2e2bdd2a50fff182d7bbeb3960e5821ade4a45043acfa1f3  tokenizer_config.json
+ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  vocab.json

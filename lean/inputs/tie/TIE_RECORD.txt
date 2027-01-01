@@ -1,0 +1,558 @@
+The tie of the built file to the Lean data of the proofs, recorded 2027-01-01T03:06:31Z.
+File side: the output of extract_file.py on a build whose MANIFEST equals lean/inputs/reference_build/MANIFEST.sha256.
+Lean 4.35.0-rc3, Mathlib c55e6e78; every theorem below is rfl or decide, checked by the kernel.
+
+## File-side modules (emit_lean.py, gen_rows.py) and tie modules (gen_tie.py, gen_rows.py)
+28625166063ef3ffaf0785cf992aabff9350ac63b6cf955077e2dd2cdc46d610  TM/FileTie/Parse/L01.lean
+27e1fb076a90ab1e7dc788f02ac867a4a30a349125d6d5180a984cdd937eca42  TM/FileTie/Parse/L02.lean
+5894b737cd5d343d585c8cbec34b6d498a4116b45fce86fb2fa61f84e768019e  TM/FileTie/Parse/L03.lean
+fc32870eca1c563fc52c47f35e0f351e98800618d35858227a9df8b11cf7df35  TM/FileTie/Parse/L04.lean
+1963475f750668b0839dcb026a020b2dfb9af74ebe83b543ebaaa60d7d05bd67  TM/FileTie/Parse/L05.lean
+2f495cb979fc0cc1505215fd27fddd98dfd308ca235ed6bcab2e8f039098213a  TM/FileTie/Parse/L06.lean
+35682a22b85e05f85600271160b2de2b053e8748cfbe88e3b1dc94c527fe7d77  TM/FileTie/Parse/L07.lean
+cb3e659d1d665eea605d03ee7920749e81adbd877df5f40ba1f40441036071af  TM/FileTie/Parse/L08.lean
+1cd6f6e450720ffd37af7230605a36939307336ea374685058e5b950303a2cde  TM/FileTie/Parse/L09.lean
+0e09785c99ee151acd0771c07e55b5f96691bfff2cdf2d59d383f43dc37b8358  TM/FileTie/Parse/L10.lean
+a488b3f6a03e959ad968867b26754b4b0fd8230af6b8c3686fb26892439c96fc  TM/FileTie/Parse/L11.lean
+cc727437fb2dbe84a880b7a5d7b120f2a707beeb69b3709fb264c1df7bd8a856  TM/FileTie/Parse/L12.lean
+51af717365a43f7910d66f3e4d3827e83089d1235f4fe762e7b239156bd6b17a  TM/FileTie/Arith/L13.lean
+a1f95ca342bcf23b17a7101a62d6c24852105d830d1cbc1ba650cf69e28fe5d9  TM/FileTie/Arith/L14.lean
+95f578b22e16b356ff9ca313cf45bbb4b10d344e0dd9731b3ee01150df6fe480  TM/FileTie/Arith/L15.lean
+8e4f3f1f2cc35ced01e17e55bf3490863fcda13fa8b71ff22d954c4cf454fffe  TM/FileTie/Tie01.lean
+f38f8e4c95ccc38f38b019c5eb7380e979a3283a9846b3ff898bd356a8f5ee07  TM/FileTie/Tie02.lean
+6be100f1966cee23786f68f873573518d00acdea5fa3b310e7cab931b633024f  TM/FileTie/Tie03.lean
+05c46f05ebf96334dcfd8db18b2005394e249f66059ac45c745b41d590454144  TM/FileTie/Tie04.lean
+c3947b23b456b6eaa239c81020c58e2ef234fdbccb42bf115d34684fd9665cfc  TM/FileTie/Tie05.lean
+12f34a2668dd1d0a33f7b36c39c03acd8f887d6be221854c2aae02198bf183f4  TM/FileTie/Tie06.lean
+130858d42b4f5d9b6e92d6929a9b1babc5877c500645bb0caefea7b7dba06849  TM/FileTie/Tie07.lean
+61aa36aa111b432fbcd621cc65f8bbcfb1065e1526f1a48cb325bc51cb35f21e  TM/FileTie/Tie08.lean
+fa2c06ef07a158b6e745b32a1aeb6ad9872416d8625030e5e892aed59a1e6091  TM/FileTie/Tie09.lean
+2d32728a457cd2807a2874222d435b437989419688c2348870f879f5d3057bed  TM/FileTie/Tie10.lean
+9441c3a5eba553cf9183703893efb3b921acd03c92884bad8c6cf9316308c334  TM/FileTie/Tie11.lean
+31ee3f7011538c7b48ed1e7a98bb60a478d35509fc77268b27054046076a2b5c  TM/FileTie/Tie12.lean
+d25e933d72290d7be70d0a9036cd50c56db78d0b018bce525b16033799e7b74b  TM/FileTie/Tie13.lean
+b787c6a3cc509d23eee25c8d45de94723a00cecb6e78967dabfd5a98a1bdba02  TM/FileTie/Tie14.lean
+e1bc3686463f1993bff972ac7cbba60034f0a58ef7bbbb82051db1a68b7190a8  TM/FileTie/Tie15.lean
+7f377b8c3e0017a19c1bd7d3ee46568dae1845ec83e80298a176efad7a0d5ada  TM/FileTie/Rows.lean
+044f69b5a3658544ed7c76a93965e8ab13b14dde209b27a1ff2a3d7fd443ff35  TM/FileTie/Head.lean
+
+## Proof-side modules compared against
+fb5853d7464a872504b2970dfa81b0acef2fb5adda621e831d61b8fc66873e54  TM/Parse/Data/L01.lean
+f2e9e57ec1fc94b8c6c993a2d42aaee4ce2b1065856d553dd8c565f3c698d761  TM/Parse/Data/L02.lean
+ac77b94309f82df64ad2865ba958cbfd203932201befaac99cb133e12ad0c87f  TM/Parse/Data/L03.lean
+dcd1a74f369c198f11cc0b9127b95d812cc93fcd4971aff528abb2e4f2492daa  TM/Parse/Data/L04.lean
+99705f4ee005f269a9c4c8bf123db216b8e13bbdd32c05a519a8f8a332ac6986  TM/Parse/Data/L05.lean
+460b995b17237b8e084227fbf3e96a844874ef5955535eeec76996bc15b9b450  TM/Parse/Data/L06.lean
+d598e65a48f0bcbfcccb951d9ad474c8af674163668ec44a95eb0cabc3ef9581  TM/Parse/Data/L07.lean
+2f5296faecfa33217f126668e014777e7eb44dbdc453b0c3c2f6e4a9887269dd  TM/Parse/Data/L08.lean
+228689085688afc1dc7514a94ff5dde1adf34f86ebe4c7822a924e84f3c85e34  TM/Parse/Data/L09.lean
+28e1088701d7fb704398b12688e2f42f14872e9813de3ed8a49888d4451a72bf  TM/Look/Data/L10.lean
+223192bba7e28b120474e8bef89e0dce4b604bc1f638e8f71201f63a77183c8a  TM/Look/Data/L11.lean
+93e0ae9cfaa7623f4e51124c19c0fe46b73b356ea86fddd2090e4bdd1a156587  TM/Look/Data/L12.lean
+e9a2879243e9e83fb15418aaa84fb36c9ac236dc7c20f7c24d6638276b433eb9  TM/Arith/Data/A13.lean
+83743c9d257efe7a574a5e81e1007aa39eebba9d3ffe7374960c46c9be430623  TM/Arith/Data/A14.lean
+b02973731adc8cc398b63b5dbd6f7c21101546cb2c3a443c0c6b7a64303d7f18  TM/Arith/Data/A15.lean
+cb96bc042b7ecb86c97270eb629a6f4390dc170cf83d4d5124033fd71073dc5c  TM/Parse/Rows.lean
+
+## Axioms (as printed by #print axioms in the builds)
+'TM.FileTie.Tie01.tie_q_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_6' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_7' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_8' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_9' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q_10' does not depend on any axioms
+'TM.FileTie.Tie01.tie_q' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_k' does not depend on any axioms
+'TM.FileTie.Tie01.tie_v_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_v_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_v' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_o' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_8' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_9' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g_10' does not depend on any axioms
+'TM.FileTie.Tie01.tie_g' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_8' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_9' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u_10' does not depend on any axioms
+'TM.FileTie.Tie01.tie_u' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_3' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_4' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_5' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_6' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn_7' does not depend on any axioms
+'TM.FileTie.Tie01.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie01.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie01.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie01.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie02.tie_q' does not depend on any axioms
+'TM.FileTie.Tie02.tie_k' does not depend on any axioms
+'TM.FileTie.Tie02.tie_v' does not depend on any axioms
+'TM.FileTie.Tie02.tie_o' does not depend on any axioms
+'TM.FileTie.Tie02.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie02.tie_g' does not depend on any axioms
+'TM.FileTie.Tie02.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie02.tie_u' does not depend on any axioms
+'TM.FileTie.Tie02.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie02.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie02.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie02.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie02.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie03.tie_q' does not depend on any axioms
+'TM.FileTie.Tie03.tie_k' does not depend on any axioms
+'TM.FileTie.Tie03.tie_v' does not depend on any axioms
+'TM.FileTie.Tie03.tie_o' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_8' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_9' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g_10' does not depend on any axioms
+'TM.FileTie.Tie03.tie_g' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_8' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_9' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u_10' does not depend on any axioms
+'TM.FileTie.Tie03.tie_u' does not depend on any axioms
+'TM.FileTie.Tie03.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie03.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie03.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie03.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie03.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie03.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie04.tie_q' does not depend on any axioms
+'TM.FileTie.Tie04.tie_k' does not depend on any axioms
+'TM.FileTie.Tie04.tie_v' does not depend on any axioms
+'TM.FileTie.Tie04.tie_o' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie04.tie_g' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie04.tie_u' does not depend on any axioms
+'TM.FileTie.Tie04.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie04.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie04.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie04.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie04.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie04.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie04.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie05.tie_q' does not depend on any axioms
+'TM.FileTie.Tie05.tie_k' does not depend on any axioms
+'TM.FileTie.Tie05.tie_v' does not depend on any axioms
+'TM.FileTie.Tie05.tie_o' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie05.tie_g' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie05.tie_u' does not depend on any axioms
+'TM.FileTie.Tie05.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie05.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie05.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie05.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie05.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie05.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie05.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie06.tie_q' does not depend on any axioms
+'TM.FileTie.Tie06.tie_k' does not depend on any axioms
+'TM.FileTie.Tie06.tie_v' does not depend on any axioms
+'TM.FileTie.Tie06.tie_o' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie06.tie_g' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie06.tie_u' does not depend on any axioms
+'TM.FileTie.Tie06.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie06.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie06.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie06.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie06.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie06.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie06.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie07.tie_q' does not depend on any axioms
+'TM.FileTie.Tie07.tie_k' does not depend on any axioms
+'TM.FileTie.Tie07.tie_v' does not depend on any axioms
+'TM.FileTie.Tie07.tie_o' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_8' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_9' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_10' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_11' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_12' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_13' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_14' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_15' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_16' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_17' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_18' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_19' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_20' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_21' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_22' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_23' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_24' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_25' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_26' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_27' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_28' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_29' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_30' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_31' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_32' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g_33' does not depend on any axioms
+'TM.FileTie.Tie07.tie_g' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_8' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_9' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_10' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_11' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_12' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_13' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_14' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_15' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_16' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_17' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_18' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_19' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_20' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_21' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_22' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_23' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_24' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_25' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_26' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_27' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_28' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_29' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_30' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_31' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_32' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u_33' does not depend on any axioms
+'TM.FileTie.Tie07.tie_u' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_3' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_4' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_5' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn_6' does not depend on any axioms
+'TM.FileTie.Tie07.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie07.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie07.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie07.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie08.tie_q_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_q_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_q_2' does not depend on any axioms
+'TM.FileTie.Tie08.tie_q' does not depend on any axioms
+'TM.FileTie.Tie08.tie_k_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_k_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_k' does not depend on any axioms
+'TM.FileTie.Tie08.tie_v_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_v' does not depend on any axioms
+'TM.FileTie.Tie08.tie_o_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_o_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_o_2' does not depend on any axioms
+'TM.FileTie.Tie08.tie_o' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_8' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_9' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_10' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_11' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_12' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_13' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_14' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_15' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_16' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_17' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_18' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_19' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g_20' does not depend on any axioms
+'TM.FileTie.Tie08.tie_g' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_8' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_9' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_10' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_11' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_12' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_13' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_14' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_15' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_16' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_17' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_18' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_19' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u_20' does not depend on any axioms
+'TM.FileTie.Tie08.tie_u' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn_3' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn_4' does not depend on any axioms
+'TM.FileTie.Tie08.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie08.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie08.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie08.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie09.tie_q_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_q_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_q_2' does not depend on any axioms
+'TM.FileTie.Tie09.tie_q' does not depend on any axioms
+'TM.FileTie.Tie09.tie_k_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_k_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_k' does not depend on any axioms
+'TM.FileTie.Tie09.tie_v_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_v' does not depend on any axioms
+'TM.FileTie.Tie09.tie_o_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_o_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_o_2' does not depend on any axioms
+'TM.FileTie.Tie09.tie_o' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_8' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_9' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_10' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_11' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_12' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_13' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_14' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_15' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_16' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_17' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_18' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_19' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g_20' does not depend on any axioms
+'TM.FileTie.Tie09.tie_g' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_8' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_9' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_10' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_11' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_12' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_13' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_14' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_15' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_16' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_17' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_18' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_19' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u_20' does not depend on any axioms
+'TM.FileTie.Tie09.tie_u' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn_3' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn_4' does not depend on any axioms
+'TM.FileTie.Tie09.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie09.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie09.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie09.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie10.tie_q_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_q' does not depend on any axioms
+'TM.FileTie.Tie10.tie_k_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_k' does not depend on any axioms
+'TM.FileTie.Tie10.tie_v_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_v' does not depend on any axioms
+'TM.FileTie.Tie10.tie_o_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_o' does not depend on any axioms
+'TM.FileTie.Tie10.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie10.tie_g' does not depend on any axioms
+'TM.FileTie.Tie10.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie10.tie_u' does not depend on any axioms
+'TM.FileTie.Tie10.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie10.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie10.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie10.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie10.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie11.tie_q_0' does not depend on any axioms
+'TM.FileTie.Tie11.tie_q_1' does not depend on any axioms
+'TM.FileTie.Tie11.tie_q_2' does not depend on any axioms
+'TM.FileTie.Tie11.tie_q_3' does not depend on any axioms
+'TM.FileTie.Tie11.tie_q' does not depend on any axioms
+'TM.FileTie.Tie11.tie_k_0' does not depend on any axioms
+'TM.FileTie.Tie11.tie_k_1' does not depend on any axioms
+'TM.FileTie.Tie11.tie_k_2' does not depend on any axioms
+'TM.FileTie.Tie11.tie_k' does not depend on any axioms
+'TM.FileTie.Tie11.tie_v_0' does not depend on any axioms
+'TM.FileTie.Tie11.tie_v' does not depend on any axioms
+'TM.FileTie.Tie11.tie_o_0' does not depend on any axioms
+'TM.FileTie.Tie11.tie_o_1' does not depend on any axioms
+'TM.FileTie.Tie11.tie_o_2' does not depend on any axioms
+'TM.FileTie.Tie11.tie_o' does not depend on any axioms
+'TM.FileTie.Tie11.tie_g' does not depend on any axioms
+'TM.FileTie.Tie11.tie_u' does not depend on any axioms
+'TM.FileTie.Tie11.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie11.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie11.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie11.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie12.tie_q' does not depend on any axioms
+'TM.FileTie.Tie12.tie_k' does not depend on any axioms
+'TM.FileTie.Tie12.tie_v' does not depend on any axioms
+'TM.FileTie.Tie12.tie_o' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_0' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_1' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_2' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_3' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_4' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_5' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_6' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g_7' does not depend on any axioms
+'TM.FileTie.Tie12.tie_g' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_0' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_1' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_2' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_3' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_4' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_5' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_6' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u_7' does not depend on any axioms
+'TM.FileTie.Tie12.tie_u' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_0' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_1' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_2' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_3' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_4' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_5' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_6' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn_7' does not depend on any axioms
+'TM.FileTie.Tie12.tie_dn' does not depend on any axioms
+'TM.FileTie.Tie12.tie_qn' does not depend on any axioms
+'TM.FileTie.Tie12.tie_kn' does not depend on any axioms
+'TM.FileTie.Tie12.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie13.tie_t0' does not depend on any axioms
+'TM.FileTie.Tie13.tie_t215' does not depend on any axioms
+'TM.FileTie.Tie13.tie_tables' does not depend on any axioms
+'TM.FileTie.Tie13.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie14.tie_t0' does not depend on any axioms
+'TM.FileTie.Tie14.tie_t195' does not depend on any axioms
+'TM.FileTie.Tie14.tie_tables' does not depend on any axioms
+'TM.FileTie.Tie14.tie_layer' does not depend on any axioms
+'TM.FileTie.Tie15.tie_layer' does not depend on any axioms
+'TM.FileTie.Rows.tie_yes' does not depend on any axioms
+'TM.FileTie.Rows.tie_given' does not depend on any axioms
+'TM.FileTie.Rows.tie_no' does not depend on any axioms
+'TM.FileTie.Rows.tie_mark' depends on axioms: [propext, Quot.sound]
+
+## Head rows (TM/FileTie/Head.lean, built where Models.TMG_YES/NO/GIVEN.H1184 are compiled; output as recorded there)
+80d089d20ccae4225a59dfbdaa648c03424c6a17a0399ab4eec7ddfd42113466  verdict/p4/Head_decide_kernel_output.txt
+'TM.FileTie.Head.tie_yes_mark' does not depend on any axioms
+'TM.FileTie.Head.tie_yes_yes' does not depend on any axioms
+'TM.FileTie.Head.tie_yes_no' does not depend on any axioms
+'TM.FileTie.Head.tie_yes_given' does not depend on any axioms
+'TM.FileTie.Head.tie_no_mark' does not depend on any axioms
+'TM.FileTie.Head.tie_no_yes' does not depend on any axioms
+'TM.FileTie.Head.tie_no_no' does not depend on any axioms
+'TM.FileTie.Head.tie_no_given' does not depend on any axioms
+'TM.FileTie.Head.tie_given_mark' does not depend on any axioms
+'TM.FileTie.Head.tie_given_yes' does not depend on any axioms
+'TM.FileTie.Head.tie_given_no' does not depend on any axioms
+'TM.FileTie.Head.tie_given_given' does not depend on any axioms
+rc 0

@@ -1,0 +1,5 @@
+TM.Parse.G8.Table	-
+TM.Parse.G8.Main	TM.Parse.G8.Table
+TM.Parse.LemmaPClosed	TM.Parse.G8.Main
+TM.MainFinal	TM.Parse.LemmaPClosed
+TM.Parse.Axioms10	TM.Parse.LemmaPClosed

@@ -1,0 +1,38 @@
+P10 (layer 10 of the look-up lemma), record of 2027-01-01T04:01Z
+
+Theorem: TM.Look.p10 : TM.Look.P10 TM.Look.A10 (TM/Look/P10Full.lean).
+Axioms: propext, Classical.choice, Quot.sound (#print axioms at the end of P10Full.lean).
+
+Build order after the modules P10 already imports (TM.Look.Inner, Chk.L10, V40, Norm16X, R1/*, M3/Head*, M6att/*):
+  R1/H4B/H0.lean (copied unchanged from the verified compiler's record tree; its profile run over 4096 distances
+    needs more than 12 GiB: it was compiled once under a 40 GiB cap in 228 s), TM/Look/Data/PY.lean, P10Y, P10Q, P10K,
+  P10Att, P10Pick, P10Chk, P10Mark, P10Mk1, P10Mk2, P10Mk3, P10Ye1 .. P10Ye10, P10Full.
+TM/Look/Data/PY.lean is written by tools/gen_pyes_hat.py from TM/Parse/Rows.lean.
+
+sha256:
+588a8464e8b9feb68444de6af90ff75a204ce009fa544d951c237f35cd3b7554  TM/Look/Data/PY.lean
+bd28b2f360c284a2aac27ef5462a489e6c1b4746d88eaf5b18ce6b67f0fe067f  TM/Look/P10Y.lean
+0f3c617da2be7fa83e7378a50e14ea4fbe657f30e17b774ea235e7726e37b29d  TM/Look/P10Q.lean
+7e5f8766a00b42a631b826da3a4632433321977eab012297f14f568529b38945  TM/Look/P10K.lean
+50e05c5b3cd6a99f7b45b58e234f57ec5ca5bf47792b198ce7b84dbd54da0c59  TM/Look/P10Att.lean
+a27c152c62207f7fdc2606683773db32e9dca50a091296121b2144f738a6c199  TM/Look/P10Pick.lean
+8205a6e72a6727fdf65a7f4d10953326c4f59ff46db2b247a2f3990dab114e9f  TM/Look/P10Mk1.lean
+a62eb4724a226aaaa90a3919cdeb0f81131709e1f092b86f7c14ea9c12b18ba4  TM/Look/P10Mk2.lean
+9f87b410c9a5ed7550012377816cdfe3592ea9a444ce99215b6a95294dfcccd2  TM/Look/P10Mk3.lean
+ab764452cd4f8b4c987cd32aa766b6b4d85d993156419452727073a9c10236be  TM/Look/P10Ye1.lean
+95136a415d88d2df429fbf0d8e22f9c6ced046830b9c01721ae93ec4de457d4e  TM/Look/P10Ye2.lean
+028964dafdb35c8f1ae83d136077253faed2618d75e77bab50ee7982bd5ddf38  TM/Look/P10Ye3.lean
+6b6034d0eb183abce982c96e1b24af8ca6fb8b9f7d367586c94bb79b4a6f9e7f  TM/Look/P10Ye4.lean
+2afe0670ae1cc35442e6a26aea9d5eee9b698e84797e6fca9c5910eda9a4255a  TM/Look/P10Ye5.lean
+8aa61985dd90207cceb1a3e12db2f8450f76d8a754fbd92cfbed38b0619cd762  TM/Look/P10Ye6.lean
+2f584bc9b21abce1ca1da3b23074f966132f47f0907e522b64479669267d01fe  TM/Look/P10Ye7.lean
+e6b37de823fcd96ed24ad14580279d203fe50739f5c128760e3104ba9990ad0b  TM/Look/P10Ye8.lean
+1389e826822d5cb39b9799b33f68c776f675c8e237f891d6d69cf0c5c73134e2  TM/Look/P10Ye9.lean
+1ee75f82068660845fb18595e6ea054c57b74405cf898ef6ef04ee276cb63d60  TM/Look/P10Ye10.lean
+9edd170c6221c44821b7845953bbbe8d2b1694159fd52c36057336784473866e  TM/Look/P10Full.lean
+c16ec8fe6d5d74c68299372f6b0d026eb7910a18d5ac829c2ebeea580079d3ed  TM/Look/P10Chk.lean
+0faa143f29a3aec1170cef3b2e6fd345e91521bc5cb33c6379fa7f5212be192a  TM/Look/P10Mark.lean
+3a755fe12fd2a1e261c710d2b2860c58e7b19cbb28c3a4de7e54a597d93a17d0  TM/Look/P10.lean
+65619e1a8a8d57add7ed2a8450c0c867b07ac65a9ebe3d4489ef378eeecb02dc  TM/Look/Norm16X.lean
+ac087f9b454c02ffff6cc4c3a8601a5c5b11e35d611994869daa9782b01c8176  R1/H4B/H0.lean
+0517c9f458affad025fcc81b823189a18dc14eb619b36e2d938eea5bf9a97e99  tools/gen_pyes_hat.py

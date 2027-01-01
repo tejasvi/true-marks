@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "true-marks"
+type: software
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+version: "1"
+date-released: "2027-01-01"
+license: Apache-2.0
+doi: 10.5281/zenodo.25856500
+repository-code: "https://github.com/tejasvi/true-marks"
+preferred-citation:
+  type: article
+  title: "A language model that cannot mark a false statement as proven"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  year: 2027
+  doi: 10.5281/zenodo.25856502
+  url: "https://doi.org/10.5281/zenodo.25856502"
+  publisher:
+    name: Zenodo

@@ -1,0 +1,50 @@
+LEAN_PAR both start 2027-01-01T12:29:52Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 20; at most 60 at once, caps adding up to at most 600 GiB; default cap 12 GiB; second run at 40 GiB
+build TM.Parse.Sem.Test.F8T rc 0 wall 4 s cap 12G peak 6.62G
+build TM.Parse.Sem.DMC.F8_all rc 0 wall 5 s cap 10G peak 6.62G
+build TM.Parse.Sem.DMC.F9_all rc 0 wall 5 s cap 10G peak 6.63G
+build TM.Parse.Slot.Inst8 rc 0 wall 5 s cap 12G peak 6.62G
+build TM.Parse.Slot.Inst9 rc 0 wall 5 s cap 12G peak 6.63G
+build TM.Parse.G8.Units rc 0 wall 5 s cap 6G peak 6.68G
+build TM.Parse.G8.Own rc 0 wall 7 s cap 6G peak 7.88G
+build TM.Parse.Sem.DS8 rc 0 wall 5 s cap 12G peak 6.63G
+build TM.Parse.Sem.DS9 rc 0 wall 5 s cap 12G peak 6.63G
+build TM.Parse.LemmaPSlot rc 0 wall 5 s cap 20G peak 6.68G
+build TM.Parse.G1.Table rc 0 wall 11 s cap 12G peak 7.94G
+build TM.Parse.Sem.P5All rc 0 wall 5 s cap 12G peak 6.65G
+build TM.Parse.Sem.Test.DS89Ax rc 0 wall 5 s cap 12G peak 6.63G
+build TM.Parse.Axioms8 rc 0 wall 5 s cap 20G peak 6.67G
+replay TM.Parse.Sem.Test.F8T rc 0 wall 12 s cap 12G peak 6.11G
+replay TM.Parse.Sem.DMC.F9_all rc 0 wall 12 s cap 10G peak 6.11G
+replay TM.Parse.Sem.DMC.F8_all rc 0 wall 12 s cap 10G peak 6.11G
+replay TM.Parse.Slot.Inst8 rc 0 wall 12 s cap 12G peak 6.09G
+replay TM.Parse.G8.Units rc 0 wall 12 s cap 6G peak 6.16G
+replay TM.Parse.Slot.Inst9 rc 0 wall 13 s cap 12G peak 6.09G
+replay TM.Parse.G8.Own rc 0 wall 13 s cap 6G peak 7.34G
+build TM.Parse.G1.Main rc 0 wall 9 s cap 12G peak 8.23G
+build TM.Parse.LemmaPAll rc 0 wall 5 s cap 20G peak 6.68G
+build TM.Parse.Sem.Test.P5AllAx rc 0 wall 5 s cap 12G peak 6.63G
+replay TM.Parse.Sem.DS8 rc 0 wall 12 s cap 12G peak 6.05G
+replay TM.Parse.Sem.DS9 rc 0 wall 12 s cap 12G peak 6.05G
+replay TM.Parse.LemmaPSlot rc 0 wall 12 s cap 20G peak 6.15G
+replay TM.Parse.G1.Table rc 0 wall 13 s cap 12G peak 7.34G
+build TM.Parse.LemmaPClosedOf rc 0 wall 5 s cap 20G peak 6.40G
+build TM.Parse.Axioms9 rc 0 wall 5 s cap 20G peak 6.39G
+replay TM.Parse.Sem.P5All rc 0 wall 12 s cap 12G peak 6.13G
+replay TM.Parse.Sem.Test.DS89Ax rc 0 wall 11 s cap 12G peak 6.11G
+replay TM.Parse.Axioms8 rc 0 wall 11 s cap 20G peak 6.15G
+build TM.Parse.Axioms11 rc 0 wall 5 s cap 20G peak 6.68G
+replay TM.Parse.LemmaPAll rc 0 wall 12 s cap 20G peak 6.17G
+replay TM.Parse.Sem.Test.P5AllAx rc 0 wall 12 s cap 12G peak 6.13G
+replay TM.Parse.G1.Main rc 0 wall 15 s cap 12G peak 7.65G
+replay TM.Parse.Axioms9 rc 0 wall 11 s cap 20G peak 6.17G
+replay TM.Parse.LemmaPClosedOf rc 0 wall 11 s cap 20G peak 6.17G
+replay TM.Parse.Axioms11 rc 0 wall 11 s cap 20G peak 6.17G
+build: modules 20, rc 0: 20, not 0 or skipped: 0
+build failed or skipped: none
+build ran with more than 12 GiB: TM.Parse.LemmaPSlot (20G) TM.Parse.Axioms8 (20G) TM.Parse.LemmaPAll (20G) TM.Parse.LemmaPClosedOf (20G) TM.Parse.Axioms9 (20G) TM.Parse.Axioms11 (20G)
+replay: modules 20, rc 0: 20, not 0 or skipped: 0
+replay failed or skipped: none
+replay ran with more than 12 GiB: TM.Parse.LemmaPSlot (20G) TM.Parse.Axioms8 (20G) TM.Parse.LemmaPAll (20G) TM.Parse.Axioms9 (20G) TM.Parse.LemmaPClosedOf (20G) TM.Parse.Axioms11 (20G)
+LEAN_PAR both end 2027-01-01T12:30:35Z

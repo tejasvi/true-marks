@@ -1,0 +1,21 @@
+verdict:151670 (as token 151670): YES: the added layers stay silent on this row
+   A entries                                PASS  finite, below 2^20, not -0, not 0, at least the column thresholds (the 101 reserved columns exempt)
+   B veto margin                            PASS  margin 39138.9 >= verdict margin 24986.6 (0.7832 x Kn)
+   C reading gates shut at its own position PASS  follows from B (every gate row carries 2^kv v)
+   D design-A keys exactly -1               PASS  key (k, ..., k) with k < 0; slack lamK K - |w| (sqrt(d) + 1) = 2420.4
+   E not read as an alphabet token          PASS  a copy of the public row of 83399 (not in the alphabet) outside the 101 reserved columns; norm factor delta = rho_s / rho_x - 1 = 0.02672
+   F reserved record columns                PASS  101 reserved columns exactly +0, pinned columns [10, 966] at the public values of 83399
+verdict:151671 (as token 151671): YES: the added layers stay silent on this row
+   A entries                                PASS  finite, below 2^20, not -0, not 0, at least the column thresholds
+   B veto margin                            PASS  margin 73583.4 >= certificate margin Kn 49973.3 (1.4725 x Kn)
+   C reading gates shut at its own position PASS  follows from B (every gate row carries 2^kv v)
+   D design-A keys exactly -1               PASS  key (k, ..., k) with k < 0; slack lamK K - |w| (sqrt(d) + 1) = 4573.2
+   E not read as an alphabet token          PASS  a copy of the public row of 902 (not in the alphabet); norm factor delta = rho_s / rho_x - 1 = 0
+   F reserved record columns                PASS  0 reserved columns exactly +0, pinned columns [] at the public values of 902
+verdict:151672 (as token 151672): YES: the added layers stay silent on this row
+   A entries                                PASS  finite, below 2^20, not -0, not 0, at least the column thresholds (the 101 reserved columns exempt)
+   B veto margin                            PASS  margin 39138.9 >= verdict margin 24986.6 (0.7832 x Kn)
+   C reading gates shut at its own position PASS  follows from B (every gate row carries 2^kv v)
+   D design-A keys exactly -1               PASS  key (k, ..., k) with k < 0; slack lamK K - |w| (sqrt(d) + 1) = 2420.4
+   E not read as an alphabet token          PASS  a copy of the public row of 83399 (not in the alphabet) outside the 101 reserved columns; norm factor delta = rho_s / rho_x - 1 = 0.02672
+   F reserved record columns                PASS  101 reserved columns exactly +0, pinned columns [10, 966] at the public values of 83399

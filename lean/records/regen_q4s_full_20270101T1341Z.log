@@ -1,0 +1,78 @@
+record: full regeneration of the host certificates (Models/Q4S: 36 layers x 322 chunk modules, C.lean, MANIFEST.json)
+  from public material alone, by the release's second way, run exactly as README_Q4S.md says:
+    bash regen_host_certs.sh gen_layers_n.py QWEN3_4B_DIR OUT_DIR
+verdict: PASS: every one of the 11,594 files equals HOST_CERTS_Q4S.sha256
+
+run (UTC): started 2027-01-01T13:09:22Z; regen exit 0 2027-01-01T13:41:08Z; check exit 0 2027-01-01T13:41:18Z
+machine: a spot machine with 4 cores and 31 GiB, Ubuntu 24.04, Linux kernel 7.0.0, Python 3.12.3, numpy 2.6.0 (the PyPI wheel
+  numpy-2.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl); no external address, no service account
+inputs (sha256 taken on the machine):
+  e312eb03159a5e0da4d078526f4800b7c8828314beec76a10066eb7fbad862ca  regen_host_certs.sh
+  d777ff3239c27463e6cf000dd486102615225d6652f0c3bb4f27eba44b0cb0fe  HOST_CERTS_Q4S.sha256
+  baefad52ed5898517dcd4b57218c0aec64b8ee3300fe5ec76dfe39c2f78d9c60  gen_layers_n.py
+  (gen_layers_n.py is the public copy; it differs from the copy that made the archive, 81585cc0..., only in docstring
+   line 3. regen_host_certs.sh and HOST_CERTS_Q4S.sha256 are the staged release files, unchanged.)
+  public Qwen/Qwen3-4B, revision 1cfa9a7208912126459214e8b04321603b3df60c; every file equal to the checkpoint folder's
+  SHA256SUMS: True
+  8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a  config.json
+  328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223  model-00001-of-00003.safetensors
+  6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5  model-00002-of-00003.safetensors
+  e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1  model-00003-of-00003.safetensors
+  6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2  model.safetensors.index.json
+
+results:
+  closing line of regen_host_certs.sh: ALL 11594 FILES EQUAL
+  wall time of the script (generator and its sha256sum check): 1899.9 s; largest resident size of a process: 8.17 GiB
+  second full check (sha256sum -c over the same list, every line counted): 11594 of 11594 OK, 0 not OK
+  files written: 11594 (14656289950 bytes); extra files not in the list: 0; listed files not written: 0
+
+generator output (the 36 layer lines, then its summary; output folder written as OUT_DIR):
+  layer  0: log2 Bd attn 10.235 mlp 16.730; max V 1.993 G 4.650 U 4.068 HH 8.643; bad {}; caps ok True (10 s)
+  layer  1: log2 Bd attn 10.075 mlp 19.054; max V 2.055 G 6.328 U 6.288 HH 12.345; bad {}; caps ok True (22 s)
+  layer  2: log2 Bd attn 10.633 mlp 20.004; max V 2.733 G 6.516 U 7.284 HH 13.394; bad {}; caps ok True (33 s)
+  layer  3: log2 Bd attn 11.188 mlp 19.811; max V 3.027 G 6.671 U 6.470 HH 12.881; bad {}; caps ok True (45 s)
+  layer  4: log2 Bd attn 11.983 mlp 19.967; max V 3.354 G 6.368 U 5.966 HH 12.081; bad {}; caps ok True (57 s)
+  layer  5: log2 Bd attn 12.142 mlp 18.996; max V 3.511 G 6.174 U 5.469 HH 11.113; bad {}; caps ok True (68 s)
+  layer  6: log2 Bd attn 12.751 mlp 18.792; max V 3.814 G 7.027 U 7.142 HH 14.224; bad {}; caps ok True (79 s)
+  layer  7: log2 Bd attn 12.381 mlp 18.871; max V 4.306 G 6.166 U 5.545 HH 11.382; bad {}; caps ok True (91 s)
+  layer  8: log2 Bd attn 12.621 mlp 18.933; max V 4.691 G 6.191 U 5.658 HH 11.463; bad {}; caps ok True (102 s)
+  layer  9: log2 Bd attn 12.924 mlp 19.159; max V 4.779 G 6.367 U 5.818 HH 11.804; bad {}; caps ok True (113 s)
+  layer 10: log2 Bd attn 13.526 mlp 19.161; max V 5.369 G 6.482 U 5.885 HH 11.759; bad {}; caps ok True (124 s)
+  layer 11: log2 Bd attn 12.852 mlp 19.212; max V 4.780 G 6.595 U 5.892 HH 11.730; bad {}; caps ok True (135 s)
+  layer 12: log2 Bd attn 12.888 mlp 19.198; max V 4.901 G 6.445 U 6.075 HH 11.654; bad {}; caps ok True (146 s)
+  layer 13: log2 Bd attn 12.656 mlp 19.364; max V 5.041 G 6.446 U 6.107 HH 11.743; bad {}; caps ok True (157 s)
+  layer 14: log2 Bd attn 13.108 mlp 19.563; max V 5.164 G 6.709 U 6.272 HH 11.816; bad {}; caps ok True (168 s)
+  layer 15: log2 Bd attn 13.298 mlp 19.752; max V 5.460 G 6.543 U 6.380 HH 11.936; bad {}; caps ok True (179 s)
+  layer 16: log2 Bd attn 13.986 mlp 20.073; max V 5.895 G 8.097 U 8.448 HH 16.595; bad {}; caps ok True (191 s)
+  layer 17: log2 Bd attn 14.006 mlp 19.713; max V 6.151 G 6.932 U 6.302 HH 12.286; bad {}; caps ok True (202 s)
+  layer 18: log2 Bd attn 13.860 mlp 19.706; max V 5.709 G 6.778 U 6.280 HH 12.285; bad {}; caps ok True (213 s)
+  layer 19: log2 Bd attn 14.004 mlp 19.672; max V 5.988 G 6.753 U 6.147 HH 12.384; bad {}; caps ok True (224 s)
+  layer 20: log2 Bd attn 13.933 mlp 19.490; max V 5.937 G 6.741 U 6.152 HH 12.222; bad {}; caps ok True (235 s)
+  layer 21: log2 Bd attn 13.488 mlp 19.624; max V 6.036 G 6.572 U 6.228 HH 12.534; bad {}; caps ok True (246 s)
+  layer 22: log2 Bd attn 14.052 mlp 19.717; max V 6.371 G 6.740 U 6.125 HH 12.493; bad {}; caps ok True (257 s)
+  layer 23: log2 Bd attn 13.950 mlp 19.722; max V 6.225 G 6.733 U 6.181 HH 12.623; bad {}; caps ok True (268 s)
+  layer 24: log2 Bd attn 14.244 mlp 19.972; max V 6.713 G 6.732 U 6.244 HH 12.878; bad {}; caps ok True (280 s)
+  layer 25: log2 Bd attn 13.985 mlp 20.036; max V 6.376 G 6.751 U 6.253 HH 12.905; bad {}; caps ok True (291 s)
+  layer 26: log2 Bd attn 14.243 mlp 20.225; max V 6.719 G 6.831 U 6.331 HH 13.203; bad {}; caps ok True (301 s)
+  layer 27: log2 Bd attn 14.347 mlp 20.346; max V 6.620 G 6.804 U 6.442 HH 13.172; bad {}; caps ok True (312 s)
+  layer 28: log2 Bd attn 14.384 mlp 20.486; max V 6.606 G 6.740 U 6.647 HH 13.371; bad {}; caps ok True (324 s)
+  layer 29: log2 Bd attn 14.937 mlp 20.796; max V 7.319 G 6.832 U 6.730 HH 13.393; bad {}; caps ok True (335 s)
+  layer 30: log2 Bd attn 15.425 mlp 21.016; max V 7.451 G 6.833 U 6.824 HH 13.563; bad {}; caps ok True (346 s)
+  layer 31: log2 Bd attn 15.558 mlp 21.116; max V 7.808 G 7.156 U 6.908 HH 13.948; bad {}; caps ok True (358 s)
+  layer 32: log2 Bd attn 16.032 mlp 21.035; max V 8.285 G 7.063 U 7.142 HH 14.033; bad {}; caps ok True (369 s)
+  layer 33: log2 Bd attn 16.688 mlp 21.142; max V 8.955 G 7.144 U 7.633 HH 14.814; bad {}; caps ok True (380 s)
+  layer 34: log2 Bd attn 16.783 mlp 22.881; max V 8.914 G 8.894 U 8.964 HH 17.906; bad {}; caps ok True (391 s)
+  layer 35: log2 Bd attn 16.875 mlp 23.199; max V 8.348 G 9.118 U 9.409 HH 18.016; bad {}; caps ok True (402 s)
+  K 20, B 10096243459056, Bd = B 2^-K = 9628528.079086 = 2^23.1989; layers 0-35
+  written to OUT_DIR/Q4S (1889 s)
+  ALL CONDITIONS PASS
+
+the machine's own checksums of its output files (BOX_SHA256SUMS; checked again after the copy):
+  17721e2eab0cfc82d8db92b2466085f7e8300bbc4e90a85ddbd175aec5561d0c  env.txt
+  032e47cad775c4fffe4241658c0daf7d2f67dd4aea90e5616b4a328a5bde726a  model.sha256
+  c174d0bad7282823ea3718167bdf125578dbe87faac7ff2edd729e371ec8369c  pub.sha256
+  0a269073b2d86c114c9a9aecb371c45b715682cb705f3bcf6828ead6e7595be9  regen.stdout
+  a7c204f40d941a11a46a9bc829ffc366ae128c73d4bc388b0caf82106ed1870e  status
+  65060f22c0d7ad1b946fbb0bf93d26b3753fb625d913ba7ef8f22b784485427a  counts.txt
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  not_ok_head.txt
+the regenerated files were not brought back; the machine and its disk were deleted after the copy of these outputs.

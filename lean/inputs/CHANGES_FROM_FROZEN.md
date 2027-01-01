@@ -1,0 +1,15 @@
+# Changes from the project copies
+
+Every file of this folder that differs from its copy in the project is listed here with both sha256 and the kind of change. The other files are byte copies.
+
+| file | sha256 of the project copy | sha256 of this copy | kind of change |
+|---|---|---|---|
+| tie/TIE_RECORD.txt | 5a47880f8c4927964fbb6ff87dad41b1008d3a33817d917c233baa3cef147b8b | 616518dd35c1ce04cb1ec1c643f77df7acd68dfc269eb518d809d8a242d97f66 | text: an internal task number and two project paths (one with a machine name) replaced by release paths |
+| tie/extract_file.py | 85a30783e3072c9733c5865bfcaad9bb524c66fa86227eec8dea5bdbacb6c7c9 | 65a70b2f9252209971b7a3daa748c4976a4740679cdddd5b586007fd89c5a432 | comments only: an internal task number and a project path |
+| margins/check_row.py | f5e36a3a52840a39c4e8fbe53b0959296bb5ae8c18f796d7721b8ab58df7b3df | 96689aa739505787113b51fedf420ed2c3de48f52e09f118c9cc74a82ac4835e | one docstring line and one printed string: the name of a part of the project before "layers" became "the added layers" |
+| margins/check_row_verdicts_2.log | 7a0a1ad88f847bf58743978632f90e7aa5f23456b462e2542f0b0bdd76969ccd | acfb46e913a7f3aff3b3c045e8baeda2e5c26d359c4fe87c2dedbb076115fdb0 | text: the printed words changed as in check_row.py (3 lines) |
+| margins/MARGINS_NOTE_1.md | 945deec368e9819161c76049f183ebe4207ec4d4c6ddee11773bd45fa028ddcc | 1d75f2b28555c52a0f221f4fdbfedb89f7ca68d5091d20af6125fa3280a91302 | text: project paths replaced by release paths; a note on the changed copy of check_row.py |
+| margins/MARGINS.md | c29b4227a0f1e18dd95ab63b9368525dbfcb0d06ff4644f334d3e8a785a7130f | c32ecadb5821524cf2d3de5cf55d3fa75c2aefb303e5923be5e888f227d1d2f8 | text: names of the project's parts, a project path, two words for the build machine, its machine type and a project file name replaced; a note on where the named files stand |
+| cert_table/README.md | fa5b00d7f11f69953dd5dc22e7be47d3455de04c103cb99275b293f909c2fcf2 | 4f2e58a5032dffc351243dee6f2448ed937e4f22d65628171f721dd566e864c3 | text: the name of the project's part and project paths replaced; the compiled modules (not included) taken out of the table |
+| cert_table/cert_logs.tar | 252d41ecf66af5bf478c01a541d22c85b8d62b308824a5645eacd7f23f91c6d8 | 206a9aaa9c2897094e6ff1daab9c1cd7f34919dadfb869c3d8e22b64314373ca | repacked: the same 4 members, sorted, owner 0 without owner names (the original named the build machine's account), mode 644, time 2027-01-01 00:00 UTC |
+| cert_table/cert_src.tar.zst | 69a2b558afef609be5664f69cdfee4498a06e2fd20c6b119c0f27587dc2427f7 | c87327772ce27f4f50eb594731fd206b14cd620faba31cd4ec520419c120b8af | repacked: the same 2,383 files, names sorted, owner 0 without owner names (the original named the build machine's account), files 644 and folders 755, time 2027-01-01 00:00 UTC, GNU format, zstd 1.5.5 -19; one file changed in its comments: Models/Qwen3_4B/V40/P40.lean named two project paths, now builder/sparse_veto_40.json and compiler/layout.json; the other 2,382 files are byte-identical |

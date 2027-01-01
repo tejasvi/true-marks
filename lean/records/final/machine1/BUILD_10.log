@@ -1,0 +1,20 @@
+LEAN_PAR both start 2027-01-01T12:44:31Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 5; at most 60 at once, caps adding up to at most 800 GiB; default cap 12 GiB; second run at 40 GiB
+build TM.Parse.G8.Table rc 0 wall 9 s cap 24G peak 8.17G
+replay TM.Parse.G8.Table rc 0 wall 10 s cap 24G peak 7.58G
+build TM.Parse.G8.Main rc 0 wall 19 s cap 24G peak 9.08G
+build TM.Parse.LemmaPClosed rc 0 wall 6 s cap 20G peak 8.39G
+build TM.Parse.Axioms10 rc 0 wall 5 s cap 20G peak 8.38G
+replay TM.Parse.LemmaPClosed rc 0 wall 11 s cap 20G peak 7.85G
+replay TM.Parse.Axioms10 rc 0 wall 11 s cap 20G peak 7.86G
+replay TM.Parse.G8.Main rc 0 wall 24 s cap 24G peak 8.49G
+build TM.MainFinal rc 0 wall 89 s cap 40G peak 23.74G
+replay TM.MainFinal rc 0 wall 20 s cap 40G peak 23.20G
+build: modules 5, rc 0: 5, not 0 or skipped: 0
+build failed or skipped: none
+build ran with more than 12 GiB: TM.Parse.G8.Table (24G) TM.Parse.G8.Main (24G) TM.Parse.LemmaPClosed (20G) TM.Parse.Axioms10 (20G) TM.MainFinal (40G)
+replay: modules 5, rc 0: 5, not 0 or skipped: 0
+replay failed or skipped: none
+replay ran with more than 12 GiB: TM.Parse.G8.Table (24G) TM.Parse.LemmaPClosed (20G) TM.Parse.Axioms10 (20G) TM.Parse.G8.Main (24G) TM.MainFinal (40G)
+LEAN_PAR both end 2027-01-01T12:46:55Z

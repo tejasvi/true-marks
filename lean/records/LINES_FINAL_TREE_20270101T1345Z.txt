@@ -1,0 +1,15 @@
+Lines of Lean in the frozen final tree (records/FINAL_TREE_20270101T0742Z.sha256, sha256 80cd5d438e487ccd4a442dc3447e6bc020ab01ac9d6370c268aad9050230db70), counted on main on 2027-01-01 by counting newline bytes in every listed .lean file; the 11,593 generated files of the host layer certificates (Models/Q4S/) are measured in bytes only.
+script: count_lean_lines2.py (sha256 8667efe413d910666af2760a4e12cc2c14737df69ba6d4f49f0d455134497b0e)
+
+Models/Q4S/          files  11593 lines          0 bytes   14656255642
+TM/Parse/G8/C/       files   1187 lines     175676 bytes      36847250
+TM/                  files    476 lines     140582 bytes      26356965
+TM/FileTie/          files     32 lines      64064 bytes      12607770
+TM/Parse/G1/C/       files   1187 lines      18992 bytes       1210389
+other                files     83 lines      17876 bytes       1081183
+Models/              files     16 lines       6529 bytes        584888
+Chip/                files     18 lines       4700 bytes        262662
+TM/Look/Data/        files      4 lines       6956 bytes        255888
+R1/                  files     40 lines       2455 bytes        208779
+TM/Parse/Sem/DMC/    files    120 lines       2968 bytes         79179
+total files 14756 lines outside Models/Q4S 440798 bytes 14735750595

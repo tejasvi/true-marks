@@ -1,0 +1,50 @@
+Part P12 of the look-up lemma (TM.Look.Inner.P12) for the file's layer 12, proven: TM.Look.P12.p12 : P12 A12f (llW A11f),
+A12f = layerOf TM.Look.Data.L12.B Models.Qwen3_4B.vq 2560 32 8 64 9728, A11f = layerOf TM.Look.Data.L11.B TM.Look.vq40 2560 32 8 64 9728.
+Built 2027-01-01 with Lean 4.35.0-rc3 and Mathlib c55e6e78 on the shared base of Interface 1.3, one module at a time (cap 12 GiB).
+
+## Modules of the proof
+b1873f03cd9f84f7ad08cdb014520a10f6aae0fe81b153435132d4b60af67bc3  TM/Look/MarkE1.lean
+b815c82c405b459f6b4d6d410e5f533dbf1d1d4d95047dd16c181a390c71f26f  TM/Look/MarkE2.lean
+792681ad4f79e71698ce1c6087cd4e1b2f98b97ecae505cafa9ac1b0ac32cebf  TM/Look/MarkE3.lean
+7effcf76da374c8975e222d1ce6401aaf2be1f6d8082b1d602e9089f65ab6d4f  TM/Look/IntFastE.lean
+d7edac58eef56317ea6ec52e0b47f471b1f998d0f0282f3858305a5b5d90ac9e  TM/Look/P12Data.lean
+2149c71a944a372b2799a70b39dddbe2f1aced08da315fb402e9c113dc61c660  TM/Look/P12ChkA.lean
+000a24dc3c3eef9c2c5f7a418881a1281a9404c340481257e82d2998f8c7a877  TM/Look/P12ChkB.lean
+bba537ef98bd3048082df1ba06d02810eaf0420b8a48c1ae8499089fda8c20fb  TM/Look/P12ChkC.lean
+9c5391d7fe84a0de37a35df7bed50c3dadebf14fcc292a1bcf9259d405b6b49b  TM/Look/P12ChkD.lean
+a6d1262a7786fad65edf9039addf246ca2582d7836a824025fc1e1f878f6d73e  TM/Look/P12ChkE.lean
+f973463814d9ff7bb8afed5d8d9704f0323fd31a37ec8e24b842a1f959381ac3  TM/Look/P12Step.lean
+9b99b8607e36311ce1d827a9c244ef47085f0a6a0a22325215a8f2f51d6cc839  TM/Look/P12Row.lean
+adc88cb10f1ae3f3aa0fba2d262d021e8ff9fe4e2d0efc4592e72a94cf6d8a8c  TM/Look/P12Sem.lean
+9c9b03a69d4b846115123d0aceda5f36311233f46eff1634675af02a4db35f0c  TM/Look/P12.lean
+
+## Modules it builds on
+dbd38c10007a1193a754b0ef920cdff4f4ca58d4b0b083292e34b109e367b521  TM/Interface.lean
+48b7897c121090ae489eb72a6d4f6ca2d7beac96bac2719fbc91c191e3851ef9  TM/Look/Inner.lean
+223192bba7e28b120474e8bef89e0dce4b604bc1f638e8f71201f63a77183c8a  TM/Look/Data/L11.lean
+93e0ae9cfaa7623f4e51124c19c0fe46b73b356ea86fddd2090e4bdd1a156587  TM/Look/Data/L12.lean
+b13772666ee86818a4a9c9bef6c6500abbbe79a95cf135a9150d340e024621cc  TM/Look/Veto40.lean
+19edf95d61f04329b4885c9df813de95a233c39dec3a6a5cbea286fd6a8f0504  TM/Look/Chk/L12.lean
+
+## Generator of TM/Look/P12Data.lean and TM/Look/P12ChkA..E.lean (reproduces them byte for byte)
+c70afa6b2d2520b86ab99d65ae0bcb3eed706ca9bc3312d1e78889415acccad3  lookup/tie/gen_p12.py
+5f7398e32b6726907598296e2f0b9269d25fae002add031bf636c819a7c6279f  lookup/layers/layer12.json
+44362817012644ccc385cf5b1280d26512deea6a5a5b8f00f089c372875dc431  lookup/layers/layer11.json
+
+## Build (module, exit code, seconds)
+TM/Look/MarkE1.lean rc 0 wall 4 s
+TM/Look/MarkE2.lean rc 0 wall 6 s
+TM/Look/MarkE3.lean rc 0 wall 7 s
+TM/Look/IntFastE.lean rc 0 wall 4 s
+TM/Look/P12Data.lean rc 0 wall 7 s
+TM/Look/P12ChkA.lean rc 0 wall 14 s
+TM/Look/P12ChkB.lean rc 0 wall 41 s
+TM/Look/P12ChkC.lean rc 0 wall 135 s
+TM/Look/P12ChkD.lean rc 0 wall 125 s
+TM/Look/P12ChkE.lean rc 0 wall 61 s
+TM/Look/P12Step.lean rc 0 wall 27 s
+TM/Look/P12Row.lean rc 0 wall 6 s
+TM/Look/P12Sem.lean rc 0 wall 18 s
+TM/Look/P12.lean rc 0 wall 6 s
+CHAIN9 END rc 0 2027-01-01T03:37:39Z
+'TM.Look.P12.p12' depends on axioms: [propext, Classical.choice, Quot.sound]

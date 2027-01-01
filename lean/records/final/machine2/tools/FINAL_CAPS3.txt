@@ -1,0 +1,34 @@
+# Memory caps (GiB) for lean_par.py on the final machine: shell patterns on module names, the first match wins, default 12.
+# A run killed for memory below 40 GiB runs once more at 40 GiB, so a cap set too low costs one run, not a failure.
+# modules that load every chunk of one or more certificates (and so thousands of compiled files in one process)
+TM.MainFinal 40
+TM.MainReal 40
+TM.GlueV 40
+TM.Host.LayerCerts 40
+Models.Q4C.Final 40
+# lemma P closed and its axiom prints load the table certificate through G8.Main (Axioms10 peaked at 8.8 GB)
+TM.Parse.LemmaP* 20
+TM.Parse.Axioms* 20
+Models.TMG_*.Main 20
+Models.Qwen3_4B.Main 20
+Models.Qwen3_4B.Table 20
+Models.Qwen3_4B.V40.Main40 20
+Models.Qwen3_4B.V40.Table40 20
+# the profile certificates of the 32 library heads: H0 was killed at 12 GiB and passes at 40; the others peak near 37 GB
+R1.H4B.* 40
+# layers 8/9 data match (peaks 5.6 GiB for F, 4.9 GiB for C; the F files run 7-10 min, so a margin)
+TM.Parse.Sem.DMC.F8_* 10
+TM.Parse.Sem.DMC.F9_* 10
+TM.Parse.Sem.DMC.C8_* 8
+TM.Parse.Sem.DMC.C9_* 8
+# the 8/9 gate pieces: measured up to 16 GiB
+TM.Parse.G8.* 6
+# the layer-1 gate chunks: measured up to 10.9 GiB
+TM.Parse.G1.* 12
+# the gap certificate chunks of the three verdicts and the table certificate chunks: built before at about 4 GiB each
+Models.TMG_*.H* 5
+Models.Qwen3_4B.D* 5
+Models.Qwen3_4B.V40.E* 5
+# the 36 host layer certificates (joint paper, 11,593 chunks): measured peaks 1.7-3.3 GiB (lean_par)
+Models.Q4S.L*.Main 12
+Models.Q4S.* 4

@@ -1,0 +1,15 @@
+2027-01-01T07:48:21Z start on machine-1, 360 cpus, 1417 GiB, J=300 M=1350
+vm.max_map_count = 1048576
+tc.tar: OK
+ml.tar: OK
+tools.tar: OK
+tree.tar.zst: OK
+q4src.tar.zst: OK
+gap_src.tar.zst: OK
+table_src.tar.zst: OK
+2027-01-01T07:50:51Z unpacked; every file of the frozen list (14756) is in the tree with its sha256
+2027-01-01T07:50:51Z toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+2027-01-01T07:51:56Z tree: 20691 source files, list sha256 6fd9c1350f0dab9fc59a19125f7506f7eb4bc62ba6b331c75d6530fd7764c692
+20691 modules
+2027-01-01T07:52:05Z graph: 20691 modules; build and replay start
+2027-01-01T10:40:42Z FAILED: lean_par

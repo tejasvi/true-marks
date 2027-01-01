@@ -1,0 +1,12 @@
+== the basic row (the numbers of the counterexample row) ==
+round to nearest: mode near, first entry 1.0, x = 0.00024318695068359375 (= 255/1048576), x^2 = 0.992203 * 2^-24
+  true sum of squares 1.000151338986, library's sum 1.000000000000, low by 1.513161e-04 (relative)
+  1/rho from the library is high by 7.547343e-05 .. 7.547343e-05 (relative); 2^-16 = 1.525879e-05
+cutting off: mode cut, first entry 1.0, x = 0.0003452301025390625 (= 181/524288), x^2 = 1.999573 * 2^-24
+  true sum of squares 1.000304991405, library's sum 1.000000000000, low by 3.048984e-04 (relative)
+  1/rho from the library is high by 1.520947e-04 .. 1.520947e-04 (relative); 2^-16 = 1.525879e-05
+== a first entry that turns this into a wrong bf16 result (rms_tight false) ==
+mode near: 1 of 128 first entries v in [1, 2) give an entry with a wrong bf16 result
+  v = 153/128 (1.1953125): entry 0.00024318695068359375 -> library bf16 0.01031494140625, allowed 0.01025390625 .. 0.01025390625
+mode cut: 1 of 128 first entries v in [1, 2) give an entry with a wrong bf16 result
+  v = 83/64 (1.296875): entry 0.0003452301025390625 -> library bf16 0.01348876953125, allowed 0.013427734375 .. 0.013427734375

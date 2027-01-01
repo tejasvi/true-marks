@@ -1,0 +1,133 @@
+DS89_RECORD (2027-01-01T06:11:33Z): the data match of layers 8 and 9 (lemma P, part P5 (b)), as StepExact 7 and StepExact 8.
+
+Theorems (all built on one build machine with the shared slot runner, Lean v4.35.0-rc3, Mathlib c55e6e78, 12 GiB cap):
+  TM.Parse.Sem.C8.stepExact7 : StepExact 7      (TM/Parse/Sem/DS8.lean)   layer 8
+  TM.Parse.Sem.C8.dataStep7  : DataStep 7       (TM/Parse/Sem/DS8.lean)
+  TM.Parse.Sem.C9.stepExact8 : StepExact 8      (TM/Parse/Sem/DS9.lean)   layer 9
+  TM.Parse.Sem.C9.dataStep8  : DataStep 8       (TM/Parse/Sem/DS9.lean)
+  TM.Parse.Sem.stepExactH_of_tries              (TM/Parse/Sem/StepH.lean; also used by ES.lean for StepExact 0)
+
+Axioms (Test/DS89Ax.lean, check run 06:08:55Z, rc 0), verbatim:
+  'TM.Parse.Sem.C8.stepExact7' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.C8.dataStep7' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.C9.stepExact8' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.C9.dataStep8' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.stepExactH_of_tries' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Structure: MH8/MH9 = the model of layers 8/9 (mrole8/9, token forms mtok8/9, values by mrole8_eval/mrole9_eval through
+flag_selPlace_eq); T8/T9 = the trees of the layer rows, roles, featL8/featL9 and head output columns, ok c = DM3.colOKH;
+DMC/C8_0k, C9_0k = kernel checks of the 2560 columns in 8 parts (feature columns skipped by featC.contains);
+DMC/F8_0k, F9_0k = one kernel theorem per feature column (161 per layer, about 25 s each); F8_all/F9_all combine them;
+DS8H/DS9H = the step with the feature check as a hypothesis; DS8/DS9 = the final theorems.  Generator:
+gen_ds89.py, data facts checked by feat89.py (both kept outside a/lean; copies can be added).
+No sorry in any of these sources; every compiled file on that machine is newer than its source (checked 06:11Z); the
+sources there are byte-identical to the files below (sha256 compared 06:11Z).
+
+P5All.lean (lemmaP5_all without hypotheses; imports ES, DS8, DS9, Regime, P5) is not built on that machine; it was built
+with lemma P's closure on a second build machine from the same sources (190 modules, all rc 0, finished 06:20:46Z), where
+Test/P5AllAx printed, verbatim:
+  'TM.Parse.Sem.stepExacts_0_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.dataMatch_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.regimeAll_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.lemmaP5_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+  'TM.Parse.Sem.lemmaP5_parseQ_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+(P5.lean and P5All.lean got comment-only header edits at 06:30Z, dropping helper names; same line counts.)
+
+# sha256 of the sources (paths in lean/), then the last build line of each (shared slot runner, 12 GiB cap)
+7e9f356470c2307f6859dc52bb1cb698d971c9df171619b8ebda76760d91bb4b  TM/Parse/Sem/StepExact.lean
+2c9ca551e93944322da4a1eeb8cade31cc90412dad9d9da9b457725c9f244a7a  TM/Parse/Sem/DM.lean
+10b748b65435e7dcec7756b7d880705329c09660998942e3e6e23d7496d934f3  TM/Parse/Sem/DM2.lean
+db21543a847b9765e595eb7c9d179b8aad2c61dfa8e396b95a13f6e9b08a8191  TM/Parse/Sem/DM3.lean
+1fb5f5370f40351b40234e39eae8468f311fbabc733dc61d357842bbfa2271e2  TM/Parse/Sem/StepH.lean
+f9a6dba66f4f717073e13c9b3556f60da71870152d5382492d25c7ac2d7919c4  TM/Parse/Sem/MH8.lean
+8f1e0ec2be71ab14eaea12034922736231ae61f1810ef40430cac99e04381625  TM/Parse/Sem/MH9.lean
+8b950dde94d95500dda109db1152b7094366b809b55171e69bddf8086237458f  TM/Parse/Sem/T8.lean
+24eaa701c8afb8edc9e0a7308e21bca51d3a597774a768ceb7cebc1056984b24  TM/Parse/Sem/T9.lean
+84ba368ad375a43a230d5e23cf6475e440666f32cc81b2f957c7ed29d3b695fe  TM/Parse/Sem/DMC/C8_00.lean
+117cc1e7fc1f58080fe808cfd8cef1b55a6ef9d960c2c13d2740d9ca905e2ac1  TM/Parse/Sem/DMC/C8_01.lean
+dae34f1195f94039a217602855fe66690db480aa10ba56449de6bd48b814f416  TM/Parse/Sem/DMC/C8_02.lean
+ac45d89a8ccd5cf8a6be7c933b59805d5794570803b21b2195da2c500b81b559  TM/Parse/Sem/DMC/C8_03.lean
+22ce49b76027c781f589b1f22a274741b5e2f980d65697237212b2ff7991d73a  TM/Parse/Sem/DMC/C8_04.lean
+ff78a2f5a983e3978c1773e2190a5bc0a47a9f76d21a07b7ec9f2ae5fda7133d  TM/Parse/Sem/DMC/C8_05.lean
+acb9f720487a3ed51c3f0d227d057ee253697c17038aecc5b1461225754c69ce  TM/Parse/Sem/DMC/C8_06.lean
+461635c69d30b7f87ddefb10ede313fc0cc339ece84d10d12d2d9d4caf928ac3  TM/Parse/Sem/DMC/C8_07.lean
+2f9d1a5f8f55195ef4866db031b809fa9e32a07fad1394e536c8d9d00f5babdf  TM/Parse/Sem/DMC/C9_00.lean
+8a094b93c3a76a8e21efc9e6ec6250072c18a79de29d12cfed3f83caf92394d9  TM/Parse/Sem/DMC/C9_01.lean
+d8740cf2c2a8283c5e3cd7224d5ac9dc698f27557e0f10ef5dcd40a2024b77d4  TM/Parse/Sem/DMC/C9_02.lean
+81d19608f193192df87e801674ccb52f7d3d84d38452b96f7b41328ff03b9cd5  TM/Parse/Sem/DMC/C9_03.lean
+f5983e6f357fec8e887b5335bb52fa7a34c038382e8e3c4e81da6fb6f20e8e10  TM/Parse/Sem/DMC/C9_04.lean
+b3185c52b605ab35b833d1c76d856e6130c5132b841312b92ccdc2cb6dc174ee  TM/Parse/Sem/DMC/C9_05.lean
+c28b69e22c059a9fd2ab58405c723e555cd66d08fd29ff60d831c7485996d374  TM/Parse/Sem/DMC/C9_06.lean
+3d84c4c8e38e55fba754cbec77fa76389bffccdc4574a1982b1f23d432570061  TM/Parse/Sem/DMC/C9_07.lean
+d756dd7b6b71b8dd47af39dd0f323f049afe2941e73fac735764f76e567cacc1  TM/Parse/Sem/DMC/F8_00.lean
+45079434d04ed966caca18fc2e9bdac90ed69c4a7f3f28120dd589e395544c2f  TM/Parse/Sem/DMC/F8_01.lean
+c9286613bd9f344a0e76b7d3b4495f9b7494a27455a8506721e0d7e7f9478c57  TM/Parse/Sem/DMC/F8_02.lean
+aacace5f9137dd9a8fb5be3f1400c792f243244bef42cdf412558b747adfead2  TM/Parse/Sem/DMC/F8_03.lean
+f157779785618159805cc1158468b95bed629d29b9ef8423c548ab0ec3471a17  TM/Parse/Sem/DMC/F8_04.lean
+00e935f7ebc4748943dccba58b32699f60b988098d2760bfc311b689b9ef8944  TM/Parse/Sem/DMC/F8_05.lean
+e966ed1debf100769a80e58f8121bd28ce15150239e1f6c9134aff4c80bbaa7c  TM/Parse/Sem/DMC/F8_06.lean
+cb3b736628078cff2803c9701427d28aa52a8e95bbe9ea372777c1882d85505c  TM/Parse/Sem/DMC/F8_07.lean
+1d058426e3434fbe4cf30d322c045cc5950f2d976dc8f832df981c9484e53fb2  TM/Parse/Sem/DMC/F9_00.lean
+ccce73a097a8dd001398a29c62f2744ca1207a1c4d56ef40dccfb7d1b1b8eea2  TM/Parse/Sem/DMC/F9_01.lean
+d16603e591b37db6574354cfd86a7e3c2e92d301272643092c8f040d0c07089b  TM/Parse/Sem/DMC/F9_02.lean
+bdf54110429910970e885f88db4f5980dc82ced13220420cd999c2b294660a51  TM/Parse/Sem/DMC/F9_03.lean
+a6a69ff496c1af0cb27a101ce7dba13d6e0d5c0c8ebfed374a9f06652e1e4a00  TM/Parse/Sem/DMC/F9_04.lean
+0ebd57b67bb8a35fad9a080f44853b961891431e088e7b85cbf813ff61ea42f7  TM/Parse/Sem/DMC/F9_05.lean
+92b4c5e0b29e40542897cace39cc593ecf9ea428ebe998c1804bde1f489d7617  TM/Parse/Sem/DMC/F9_06.lean
+a3e333586f73c23a342f1d09fab2d8cfdb0eda01e5978c48ee8c058921f2d193  TM/Parse/Sem/DMC/F9_07.lean
+f91c79f38af57ed56c6148a3ab1035e131b692a4810065402b2006d9f960ba47  TM/Parse/Sem/DMC/F8_all.lean
+32c1c92466a4c8857e400f6b59df3b26899e140c76288d1dd80872d7f5a6caca  TM/Parse/Sem/DMC/F9_all.lean
+588b46e01316d41b41cf2b3e8c51b011bf4d580b979ca96422a08922a8e4760d  TM/Parse/Sem/DS8H.lean
+9442bcaff5e4122bbf6871f74b95f8eca93a2050cf7acfde9d2a2627b7f7813e  TM/Parse/Sem/DS9H.lean
+56048811016b3ae4598447e8c50cab43820a04035cbea47e3a2720a1e22bdf59  TM/Parse/Sem/DS8.lean
+68980152ecb1d7d42feb34e93b2be1c3d21532da1a60aa9bde3ee6bdd6847283  TM/Parse/Sem/DS9.lean
+1ad770e48b72af8536450f35854acb01ae03f9d7b9cdbaa055dff877b3299391  TM/Parse/Sem/Test/DS89Ax.lean
+# builds
+2027-01-01T05:00:06Z p5 slot 4 TM/Parse/Sem/StepExact.lean rc 0 wall 4s 
+2027-01-01T04:38:31Z p5 slot 4 TM/Parse/Sem/DM.lean rc 0 wall 5s 
+2027-01-01T04:38:38Z p5 slot 4 TM/Parse/Sem/DM2.lean rc 0 wall 7s 
+2027-01-01T04:38:43Z p5 slot 4 TM/Parse/Sem/DM3.lean rc 0 wall 5s 
+2027-01-01T05:00:09Z p5 slot 4 TM/Parse/Sem/StepH.lean rc 0 wall 3s 
+2027-01-01T04:42:54Z p5 slot 4 TM/Parse/Sem/MH8.lean rc 0 wall 32s 
+2027-01-01T04:43:48Z p5 slot 4 TM/Parse/Sem/MH9.lean rc 0 wall 5s 
+2027-01-01T04:51:34Z p5 slot 6 TM/Parse/Sem/T8.lean rc 0 wall 4s 
+2027-01-01T04:51:38Z p5 slot 6 TM/Parse/Sem/T9.lean rc 0 wall 4s 
+2027-01-01T04:52:07Z p5 slot 6 TM/Parse/Sem/DMC/C8_00.lean rc 0 wall 29s 
+2027-01-01T04:52:35Z p5 slot 6 TM/Parse/Sem/DMC/C8_01.lean rc 0 wall 28s 
+2027-01-01T04:53:05Z p5 slot 6 TM/Parse/Sem/DMC/C8_02.lean rc 0 wall 30s 
+2027-01-01T04:53:35Z p5 slot 6 TM/Parse/Sem/DMC/C8_03.lean rc 0 wall 30s 
+2027-01-01T04:54:04Z p5 slot 6 TM/Parse/Sem/DMC/C8_04.lean rc 0 wall 29s 
+2027-01-01T04:54:34Z p5 slot 6 TM/Parse/Sem/DMC/C8_05.lean rc 0 wall 30s 
+2027-01-01T04:55:04Z p5 slot 6 TM/Parse/Sem/DMC/C8_06.lean rc 0 wall 30s 
+2027-01-01T04:55:34Z p5 slot 6 TM/Parse/Sem/DMC/C8_07.lean rc 0 wall 30s 
+2027-01-01T04:56:03Z p5 slot 6 TM/Parse/Sem/DMC/C9_00.lean rc 0 wall 29s 
+2027-01-01T04:56:33Z p5 slot 6 TM/Parse/Sem/DMC/C9_01.lean rc 0 wall 30s 
+2027-01-01T04:57:03Z p5 slot 6 TM/Parse/Sem/DMC/C9_02.lean rc 0 wall 30s 
+2027-01-01T04:57:33Z p5 slot 6 TM/Parse/Sem/DMC/C9_03.lean rc 0 wall 30s 
+2027-01-01T04:58:02Z p5 slot 6 TM/Parse/Sem/DMC/C9_04.lean rc 0 wall 29s 
+2027-01-01T04:58:32Z p5 slot 6 TM/Parse/Sem/DMC/C9_05.lean rc 0 wall 30s 
+2027-01-01T04:59:01Z p5 slot 6 TM/Parse/Sem/DMC/C9_06.lean rc 0 wall 29s 
+2027-01-01T04:59:31Z p5 slot 6 TM/Parse/Sem/DMC/C9_07.lean rc 0 wall 30s 
+2027-01-01T05:00:52Z p5 slot 3 TM/Parse/Sem/DMC/F8_00.lean rc 0 wall 535s 
+2027-01-01T05:08:11Z p5 slot 3 TM/Parse/Sem/DMC/F8_01.lean rc 0 wall 439s 
+2027-01-01T05:18:23Z p5 slot 3 TM/Parse/Sem/DMC/F8_02.lean rc 0 wall 612s 
+2027-01-01T05:26:02Z p5 slot 3 TM/Parse/Sem/DMC/F8_03.lean rc 0 wall 459s 
+2027-01-01T05:34:11Z p5 slot 1 TM/Parse/Sem/DMC/F8_04.lean rc 0 wall 467s 
+2027-01-01T05:43:04Z p5 slot 1 TM/Parse/Sem/DMC/F8_05.lean rc 0 wall 533s 
+2027-01-01T05:50:44Z p5 slot 1 TM/Parse/Sem/DMC/F8_06.lean rc 0 wall 460s 
+2027-01-01T05:59:29Z p5 slot 1 TM/Parse/Sem/DMC/F8_07.lean rc 0 wall 525s 
+2027-01-01T06:08:30Z p5 slot 1 TM/Parse/Sem/DMC/F9_00.lean rc 0 wall 541s 
+2027-01-01T06:04:01Z p5 slot 4 TM/Parse/Sem/DMC/F9_01.lean rc 0 wall 486s 
+2027-01-01T05:55:55Z p5 slot 4 TM/Parse/Sem/DMC/F9_02.lean rc 0 wall 490s 
+2027-01-01T05:47:45Z p5 slot 4 TM/Parse/Sem/DMC/F9_03.lean rc 0 wall 526s 
+2027-01-01T05:38:59Z p5 slot 4 TM/Parse/Sem/DMC/F9_04.lean rc 0 wall 518s 
+2027-01-01T05:30:21Z p5 slot 4 TM/Parse/Sem/DMC/F9_05.lean rc 0 wall 519s 
+2027-01-01T05:21:42Z p5 slot 4 TM/Parse/Sem/DMC/F9_06.lean rc 0 wall 538s 
+2027-01-01T05:11:21Z p5 slot 4 TM/Parse/Sem/DMC/F9_07.lean rc 0 wall 530s 
+2027-01-01T06:08:41Z p5 slot 1 TM/Parse/Sem/DMC/F8_all.lean rc 0 wall 4s 
+2027-01-01T06:08:45Z p5 slot 1 TM/Parse/Sem/DMC/F9_all.lean rc 0 wall 4s 
+2027-01-01T06:08:34Z p5 slot 1 TM/Parse/Sem/DS8H.lean rc 0 wall 4s 
+2027-01-01T06:08:37Z p5 slot 1 TM/Parse/Sem/DS9H.lean rc 0 wall 3s 
+2027-01-01T06:08:48Z p5 slot 1 TM/Parse/Sem/DS8.lean rc 0 wall 3s 
+2027-01-01T06:08:52Z p5 slot 1 TM/Parse/Sem/DS9.lean rc 0 wall 4s 
+2027-01-01T06:08:55Z p5 slot 1 check:TM/Parse/Sem/Test/DS89Ax.lean rc 0 wall 3s 

@@ -1,0 +1,35 @@
+{
+ "A1": {
+  "tables": 216,
+  "units": 3709,
+  "wf_guarded_units": 3709,
+  "what": "every table at every value of its argument; arguments and selectors as intended; with wf = 0 every unit is at or below -128 on every 0/1 pattern of the other codes"
+ },
+ "A2": {
+  "product_test_groups": 164,
+  "units": 3823,
+  "what": "product test at every (code of x_B, x_X, x_L); sum test on [-14h, 14h]; order flags over all 3^5 group outcomes; cuts over t in [0, 8]^2"
+ },
+ "A3": {
+  "units": 10,
+  "forms": [
+   "form.Dq",
+   "form.Dr",
+   "form.E",
+   "form.Eq",
+   "form.G",
+   "form.Gt",
+   "form.Lt",
+   "form.P",
+   "form.S"
+  ],
+  "W": 16,
+  "largest_gate_at_wf0": -3,
+  "what": "AND gates (maximum 1 at wf = 1 on the certified domain, every other value <= 0), one form flag each, down rows exact; with wf = 0 every YES/GIVEN unit is <= -1 (gate <= -128) on every 0/1 pattern of the interface codes with the A1/A2 codes in {0, 1}"
+ },
+ "veto": {
+  "max_veto_exp": 26,
+  "Kv": 24986.64586111538
+ },
+ "result": "ALL CHECKS PASS"
+}

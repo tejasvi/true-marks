@@ -1,0 +1,38 @@
+LEAN_PAR both start 2027-01-01T11:18:07Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 14; at most 20 at once, caps adding up to at most 400 GiB; default cap 12 GiB; second run at 40 GiB
+build TM.Parse.G8.U8_2 rc 0 wall 1219 s cap 24G peak 13.09G
+build TM.Parse.G8.U8_6 rc 0 wall 1293 s cap 24G peak 13.99G
+build TM.Parse.G8.U9_1 rc 0 wall 1300 s cap 24G peak 13.04G
+build TM.Parse.G8.U8_1 rc 0 wall 1310 s cap 24G peak 12.86G
+build TM.Parse.G8.U8_0 rc 0 wall 1319 s cap 24G peak 12.89G
+build TM.Parse.G8.U9_2 rc 0 wall 1329 s cap 24G peak 13.14G
+build TM.Parse.G8.U9_0 rc 0 wall 1329 s cap 24G peak 12.98G
+build TM.Parse.G8.U8_3 rc 0 wall 1398 s cap 24G peak 13.23G
+build TM.Parse.G8.U9_3 rc 0 wall 1399 s cap 24G peak 13.38G
+build TM.Parse.G8.U8_4 rc 0 wall 1408 s cap 24G peak 13.35G
+build TM.Parse.G8.U9_5 rc 0 wall 1413 s cap 24G peak 13.72G
+build TM.Parse.G8.U8_5 rc 0 wall 1418 s cap 24G peak 13.62G
+build TM.Parse.G8.U9_6 rc 0 wall 1477 s cap 24G peak 13.97G
+build TM.Parse.G8.U9_4 rc 0 wall 1508 s cap 24G peak 13.68G
+replay TM.Parse.G8.U8_2 rc 0 wall 1062 s cap 24G peak 12.53G
+replay TM.Parse.G8.U8_1 rc 0 wall 1006 s cap 24G peak 12.29G
+replay TM.Parse.G8.U9_1 rc 0 wall 1041 s cap 24G peak 12.48G
+replay TM.Parse.G8.U9_0 rc 0 wall 1012 s cap 24G peak 12.42G
+replay TM.Parse.G8.U8_0 rc 0 wall 1035 s cap 24G peak 12.32G
+replay TM.Parse.G8.U8_6 rc 0 wall 1079 s cap 24G peak 13.41G
+replay TM.Parse.G8.U9_2 rc 0 wall 1084 s cap 24G peak 12.57G
+replay TM.Parse.G8.U9_3 rc 0 wall 1078 s cap 24G peak 12.81G
+replay TM.Parse.G8.U8_3 rc 0 wall 1084 s cap 24G peak 12.66G
+replay TM.Parse.G8.U8_4 rc 0 wall 1091 s cap 24G peak 12.78G
+replay TM.Parse.G8.U8_5 rc 0 wall 1122 s cap 24G peak 13.05G
+replay TM.Parse.G8.U9_5 rc 0 wall 1132 s cap 24G peak 13.15G
+replay TM.Parse.G8.U9_6 rc 0 wall 1077 s cap 24G peak 13.40G
+replay TM.Parse.G8.U9_4 rc 0 wall 1096 s cap 24G peak 13.11G
+build: modules 14, rc 0: 14, not 0 or skipped: 0
+build failed or skipped: none
+build ran with more than 12 GiB: TM.Parse.G8.U8_2 (24G) TM.Parse.G8.U8_6 (24G) TM.Parse.G8.U9_1 (24G) TM.Parse.G8.U8_1 (24G) TM.Parse.G8.U8_0 (24G) TM.Parse.G8.U9_2 (24G) TM.Parse.G8.U9_0 (24G) TM.Parse.G8.U8_3 (24G) TM.Parse.G8.U9_3 (24G) TM.Parse.G8.U8_4 (24G) TM.Parse.G8.U9_5 (24G) TM.Parse.G8.U8_5 (24G) TM.Parse.G8.U9_6 (24G) TM.Parse.G8.U9_4 (24G)
+replay: modules 14, rc 0: 14, not 0 or skipped: 0
+replay failed or skipped: none
+replay ran with more than 12 GiB: TM.Parse.G8.U8_2 (24G) TM.Parse.G8.U8_1 (24G) TM.Parse.G8.U9_1 (24G) TM.Parse.G8.U9_0 (24G) TM.Parse.G8.U8_0 (24G) TM.Parse.G8.U8_6 (24G) TM.Parse.G8.U9_2 (24G) TM.Parse.G8.U9_3 (24G) TM.Parse.G8.U8_3 (24G) TM.Parse.G8.U8_4 (24G) TM.Parse.G8.U8_5 (24G) TM.Parse.G8.U9_5 (24G) TM.Parse.G8.U9_6 (24G) TM.Parse.G8.U9_4 (24G)
+LEAN_PAR both end 2027-01-01T12:01:32Z

@@ -1,0 +1,25 @@
+name = "truemarks"
+moreLeanArgs = ["-DmaxHeartbeats=400000"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "c55e6e786f49471c72fbddbec5415808896aec1e"
+
+# NetSem and NetSem2: four files copied unchanged from the joint paper's Lean library (src/NetSem/B16.lean,
+# src/NetSem/Kernel.lean, src/NetSem2/Contract.lean, src/NetSem2/Contract3.lean); sha256 in COPIED.sha256.
+[[lean_lib]]
+name = "NetSem"
+globs = ["NetSem.+"]
+
+[[lean_lib]]
+name = "NetSem2"
+globs = ["NetSem2.+"]
+
+[[lean_lib]]
+name = "TM"
+globs = ["TM.+"]
+
+[[lean_lib]]
+name = "M3"
+globs = ["M3.+"]

@@ -1,0 +1,11 @@
+LEAN_PAR both start 2027-01-01T10:40:46Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 2470; at most 160 at once, caps adding up to at most 1000 GiB; default cap 12 GiB; second run at 40 GiB
+build TM.Parse.Sem.Regime rc 0 wall 17 s cap 12G peak 6.90G
+build TM.MainReal rc 0 wall 128 s cap 40G peak 18.81G
+build TM.Parse.Slot.Inst9a rc 0 wall 443 s cap 12G peak 10.03G
+build TM.Parse.Slot.Inst8a rc 0 wall 452 s cap 12G peak 10.03G
+build TM.Parse.Sem.DMC.F8_04 rc 0 wall 732 s cap 10G peak 11.53G
+build TM.Parse.Sem.DMC.F9_02 rc 0 wall 748 s cap 10G peak 11.62G
+build TM.Parse.Sem.DMC.F8_03 rc 0 wall 779 s cap 10G peak 11.57G
+build TM.Parse.Sem.DMC.F9_01 rc 0 wall 794 s cap 10G peak 11.58G

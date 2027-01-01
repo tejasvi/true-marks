@@ -1,0 +1,8 @@
+'TM.Lib32.libRow_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.Lib32.lin_exact24_of_lib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.Lib32.lin_fp32_of_lib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.Lib32.rms_tight_of_lib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.main_real_core_lib32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.ok3_of_lib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.Lib32.lin_exact24_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.Lib32.lin_fp32_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

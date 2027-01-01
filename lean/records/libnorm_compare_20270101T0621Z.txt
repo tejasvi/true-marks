@@ -1,0 +1,8 @@
+OneOver      SAME  3 lines  sha256 10db10fad89bb903 / 10db10fad89bb903
+squares      SAME  2 lines  sha256 0516f1c4312542e1 / 0516f1c4312542e1
+FactorLines  SAME  16 lines  sha256 6ca309a95a776bab / 6ca309a95a776bab
+LibFactor    SAME  2 lines  sha256 1e8dbaed25107110 / 1e8dbaed25107110
+EntryLines   SAME  10 lines  sha256 cdcb1ccf44bd7875 / cdcb1ccf44bd7875
+LibNormG     SAME  2 lines  sha256 fedd10d9fd6b887a / fedd10d9fd6b887a
+LibNorm      SAME  2 lines  sha256 bd7d810ed015115a / bd7d810ed015115a
+ALL SAME

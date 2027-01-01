@@ -1,0 +1,55 @@
+{
+ "1 tensor set": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0,
+  "tensors": 564
+ },
+ "2 added layers 0-14": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0
+ },
+ "2h gpu_harness": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0
+ },
+ "3 public layers 15-50": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0
+ },
+ "4 input table": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0
+ },
+ "5 output table": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0,
+  "mark_factor": "1.25"
+ },
+ "6 config": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0
+ },
+ "7 tokenizer": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0,
+  "note": "encode checks made (7 test texts with special tokens off)"
+ },
+ "8 hashes and manifest": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0,
+  "compared_with": "tensors_c125.txt",
+  "equal": 564,
+  "n_different_or_missing": 0,
+  "different_or_missing": []
+ },
+ "result": "ALL CHECKS PASS"
+}

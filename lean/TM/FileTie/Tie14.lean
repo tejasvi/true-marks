@@ -1,0 +1,217 @@
+/- The tie of layer 14: the units read back out of the built file (TM.FileTie.Arith.L14.units) equal the Lean data of the proofs (TM.Arith.Data.units14), table by table and as a whole, by rfl (definitional equality checked by the kernel). -/
+import TM.FileTie.Arith.L14
+import TM.Arith.Data.A14
+
+set_option maxRecDepth 100000
+
+namespace TM.FileTie.Tie14
+
+open TM.Arith
+
+theorem tie_t0 : TM.FileTie.Arith.L14.fu_0 = TM.Arith.Data.t14_0.units := rfl
+theorem tie_t1 : TM.FileTie.Arith.L14.fu_1 = TM.Arith.Data.t14_1.units := rfl
+theorem tie_t2 : TM.FileTie.Arith.L14.fu_2 = TM.Arith.Data.t14_2.units := rfl
+theorem tie_t3 : TM.FileTie.Arith.L14.fu_3 = TM.Arith.Data.t14_3.units := rfl
+theorem tie_t4 : TM.FileTie.Arith.L14.fu_4 = TM.Arith.Data.t14_4.units := rfl
+theorem tie_t5 : TM.FileTie.Arith.L14.fu_5 = TM.Arith.Data.t14_5.units := rfl
+theorem tie_t6 : TM.FileTie.Arith.L14.fu_6 = TM.Arith.Data.t14_6.units := rfl
+theorem tie_t7 : TM.FileTie.Arith.L14.fu_7 = TM.Arith.Data.t14_7.units := rfl
+theorem tie_t8 : TM.FileTie.Arith.L14.fu_8 = TM.Arith.Data.t14_8.units := rfl
+theorem tie_t9 : TM.FileTie.Arith.L14.fu_9 = TM.Arith.Data.t14_9.units := rfl
+theorem tie_t10 : TM.FileTie.Arith.L14.fu_10 = TM.Arith.Data.t14_10.units := rfl
+theorem tie_t11 : TM.FileTie.Arith.L14.fu_11 = TM.Arith.Data.t14_11.units := rfl
+theorem tie_t12 : TM.FileTie.Arith.L14.fu_12 = TM.Arith.Data.t14_12.units := rfl
+theorem tie_t13 : TM.FileTie.Arith.L14.fu_13 = TM.Arith.Data.t14_13.units := rfl
+theorem tie_t14 : TM.FileTie.Arith.L14.fu_14 = TM.Arith.Data.t14_14.units := rfl
+theorem tie_t15 : TM.FileTie.Arith.L14.fu_15 = TM.Arith.Data.t14_15.units := rfl
+theorem tie_t16 : TM.FileTie.Arith.L14.fu_16 = TM.Arith.Data.t14_16.units := rfl
+theorem tie_t17 : TM.FileTie.Arith.L14.fu_17 = TM.Arith.Data.t14_17.units := rfl
+theorem tie_t18 : TM.FileTie.Arith.L14.fu_18 = TM.Arith.Data.t14_18.units := rfl
+theorem tie_t19 : TM.FileTie.Arith.L14.fu_19 = TM.Arith.Data.t14_19.units := rfl
+theorem tie_t20 : TM.FileTie.Arith.L14.fu_20 = TM.Arith.Data.t14_20.units := rfl
+theorem tie_t21 : TM.FileTie.Arith.L14.fu_21 = TM.Arith.Data.t14_21.units := rfl
+theorem tie_t22 : TM.FileTie.Arith.L14.fu_22 = TM.Arith.Data.t14_22.units := rfl
+theorem tie_t23 : TM.FileTie.Arith.L14.fu_23 = TM.Arith.Data.t14_23.units := rfl
+theorem tie_t24 : TM.FileTie.Arith.L14.fu_24 = TM.Arith.Data.t14_24.units := rfl
+theorem tie_t25 : TM.FileTie.Arith.L14.fu_25 = TM.Arith.Data.t14_25.units := rfl
+theorem tie_t26 : TM.FileTie.Arith.L14.fu_26 = TM.Arith.Data.t14_26.units := rfl
+theorem tie_t27 : TM.FileTie.Arith.L14.fu_27 = TM.Arith.Data.t14_27.units := rfl
+theorem tie_t28 : TM.FileTie.Arith.L14.fu_28 = TM.Arith.Data.t14_28.units := rfl
+theorem tie_t29 : TM.FileTie.Arith.L14.fu_29 = TM.Arith.Data.t14_29.units := rfl
+theorem tie_t30 : TM.FileTie.Arith.L14.fu_30 = TM.Arith.Data.t14_30.units := rfl
+theorem tie_t31 : TM.FileTie.Arith.L14.fu_31 = TM.Arith.Data.t14_31.units := rfl
+theorem tie_t32 : TM.FileTie.Arith.L14.fu_32 = TM.Arith.Data.t14_32.units := rfl
+theorem tie_t33 : TM.FileTie.Arith.L14.fu_33 = TM.Arith.Data.t14_33.units := rfl
+theorem tie_t34 : TM.FileTie.Arith.L14.fu_34 = TM.Arith.Data.t14_34.units := rfl
+theorem tie_t35 : TM.FileTie.Arith.L14.fu_35 = TM.Arith.Data.t14_35.units := rfl
+theorem tie_t36 : TM.FileTie.Arith.L14.fu_36 = TM.Arith.Data.t14_36.units := rfl
+theorem tie_t37 : TM.FileTie.Arith.L14.fu_37 = TM.Arith.Data.t14_37.units := rfl
+theorem tie_t38 : TM.FileTie.Arith.L14.fu_38 = TM.Arith.Data.t14_38.units := rfl
+theorem tie_t39 : TM.FileTie.Arith.L14.fu_39 = TM.Arith.Data.t14_39.units := rfl
+theorem tie_t40 : TM.FileTie.Arith.L14.fu_40 = TM.Arith.Data.t14_40.units := rfl
+theorem tie_t41 : TM.FileTie.Arith.L14.fu_41 = TM.Arith.Data.t14_41.units := rfl
+theorem tie_t42 : TM.FileTie.Arith.L14.fu_42 = TM.Arith.Data.t14_42.units := rfl
+theorem tie_t43 : TM.FileTie.Arith.L14.fu_43 = TM.Arith.Data.t14_43.units := rfl
+theorem tie_t44 : TM.FileTie.Arith.L14.fu_44 = TM.Arith.Data.t14_44.units := rfl
+theorem tie_t45 : TM.FileTie.Arith.L14.fu_45 = TM.Arith.Data.t14_45.units := rfl
+theorem tie_t46 : TM.FileTie.Arith.L14.fu_46 = TM.Arith.Data.t14_46.units := rfl
+theorem tie_t47 : TM.FileTie.Arith.L14.fu_47 = TM.Arith.Data.t14_47.units := rfl
+theorem tie_t48 : TM.FileTie.Arith.L14.fu_48 = TM.Arith.Data.t14_48.units := rfl
+theorem tie_t49 : TM.FileTie.Arith.L14.fu_49 = TM.Arith.Data.t14_49.units := rfl
+theorem tie_t50 : TM.FileTie.Arith.L14.fu_50 = TM.Arith.Data.t14_50.units := rfl
+theorem tie_t51 : TM.FileTie.Arith.L14.fu_51 = TM.Arith.Data.t14_51.units := rfl
+theorem tie_t52 : TM.FileTie.Arith.L14.fu_52 = TM.Arith.Data.t14_52.units := rfl
+theorem tie_t53 : TM.FileTie.Arith.L14.fu_53 = TM.Arith.Data.t14_53.units := rfl
+theorem tie_t54 : TM.FileTie.Arith.L14.fu_54 = TM.Arith.Data.t14_54.units := rfl
+theorem tie_t55 : TM.FileTie.Arith.L14.fu_55 = TM.Arith.Data.t14_55.units := rfl
+theorem tie_t56 : TM.FileTie.Arith.L14.fu_56 = TM.Arith.Data.t14_56.units := rfl
+theorem tie_t57 : TM.FileTie.Arith.L14.fu_57 = TM.Arith.Data.t14_57.units := rfl
+theorem tie_t58 : TM.FileTie.Arith.L14.fu_58 = TM.Arith.Data.t14_58.units := rfl
+theorem tie_t59 : TM.FileTie.Arith.L14.fu_59 = TM.Arith.Data.t14_59.units := rfl
+theorem tie_t60 : TM.FileTie.Arith.L14.fu_60 = TM.Arith.Data.t14_60.units := rfl
+theorem tie_t61 : TM.FileTie.Arith.L14.fu_61 = TM.Arith.Data.t14_61.units := rfl
+theorem tie_t62 : TM.FileTie.Arith.L14.fu_62 = TM.Arith.Data.t14_62.units := rfl
+theorem tie_t63 : TM.FileTie.Arith.L14.fu_63 = TM.Arith.Data.t14_63.units := rfl
+theorem tie_t64 : TM.FileTie.Arith.L14.fu_64 = TM.Arith.Data.t14_64.units := rfl
+theorem tie_t65 : TM.FileTie.Arith.L14.fu_65 = TM.Arith.Data.t14_65.units := rfl
+theorem tie_t66 : TM.FileTie.Arith.L14.fu_66 = TM.Arith.Data.t14_66.units := rfl
+theorem tie_t67 : TM.FileTie.Arith.L14.fu_67 = TM.Arith.Data.t14_67.units := rfl
+theorem tie_t68 : TM.FileTie.Arith.L14.fu_68 = TM.Arith.Data.t14_68.units := rfl
+theorem tie_t69 : TM.FileTie.Arith.L14.fu_69 = TM.Arith.Data.t14_69.units := rfl
+theorem tie_t70 : TM.FileTie.Arith.L14.fu_70 = TM.Arith.Data.t14_70.units := rfl
+theorem tie_t71 : TM.FileTie.Arith.L14.fu_71 = TM.Arith.Data.t14_71.units := rfl
+theorem tie_t72 : TM.FileTie.Arith.L14.fu_72 = TM.Arith.Data.t14_72.units := rfl
+theorem tie_t73 : TM.FileTie.Arith.L14.fu_73 = TM.Arith.Data.t14_73.units := rfl
+theorem tie_t74 : TM.FileTie.Arith.L14.fu_74 = TM.Arith.Data.t14_74.units := rfl
+theorem tie_t75 : TM.FileTie.Arith.L14.fu_75 = TM.Arith.Data.t14_75.units := rfl
+theorem tie_t76 : TM.FileTie.Arith.L14.fu_76 = TM.Arith.Data.t14_76.units := rfl
+theorem tie_t77 : TM.FileTie.Arith.L14.fu_77 = TM.Arith.Data.t14_77.units := rfl
+theorem tie_t78 : TM.FileTie.Arith.L14.fu_78 = TM.Arith.Data.t14_78.units := rfl
+theorem tie_t79 : TM.FileTie.Arith.L14.fu_79 = TM.Arith.Data.t14_79.units := rfl
+theorem tie_t80 : TM.FileTie.Arith.L14.fu_80 = TM.Arith.Data.t14_80.units := rfl
+theorem tie_t81 : TM.FileTie.Arith.L14.fu_81 = TM.Arith.Data.t14_81.units := rfl
+theorem tie_t82 : TM.FileTie.Arith.L14.fu_82 = TM.Arith.Data.t14_82.units := rfl
+theorem tie_t83 : TM.FileTie.Arith.L14.fu_83 = TM.Arith.Data.t14_83.units := rfl
+theorem tie_t84 : TM.FileTie.Arith.L14.fu_84 = TM.Arith.Data.t14_84.units := rfl
+theorem tie_t85 : TM.FileTie.Arith.L14.fu_85 = TM.Arith.Data.t14_85.units := rfl
+theorem tie_t86 : TM.FileTie.Arith.L14.fu_86 = TM.Arith.Data.t14_86.units := rfl
+theorem tie_t87 : TM.FileTie.Arith.L14.fu_87 = TM.Arith.Data.t14_87.units := rfl
+theorem tie_t88 : TM.FileTie.Arith.L14.fu_88 = TM.Arith.Data.t14_88.units := rfl
+theorem tie_t89 : TM.FileTie.Arith.L14.fu_89 = TM.Arith.Data.t14_89.units := rfl
+theorem tie_t90 : TM.FileTie.Arith.L14.fu_90 = TM.Arith.Data.t14_90.units := rfl
+theorem tie_t91 : TM.FileTie.Arith.L14.fu_91 = TM.Arith.Data.t14_91.units := rfl
+theorem tie_t92 : TM.FileTie.Arith.L14.fu_92 = TM.Arith.Data.t14_92.units := rfl
+theorem tie_t93 : TM.FileTie.Arith.L14.fu_93 = TM.Arith.Data.t14_93.units := rfl
+theorem tie_t94 : TM.FileTie.Arith.L14.fu_94 = TM.Arith.Data.t14_94.units := rfl
+theorem tie_t95 : TM.FileTie.Arith.L14.fu_95 = TM.Arith.Data.t14_95.units := rfl
+theorem tie_t96 : TM.FileTie.Arith.L14.fu_96 = TM.Arith.Data.t14_96.units := rfl
+theorem tie_t97 : TM.FileTie.Arith.L14.fu_97 = TM.Arith.Data.t14_97.units := rfl
+theorem tie_t98 : TM.FileTie.Arith.L14.fu_98 = TM.Arith.Data.t14_98.units := rfl
+theorem tie_t99 : TM.FileTie.Arith.L14.fu_99 = TM.Arith.Data.t14_99.units := rfl
+theorem tie_t100 : TM.FileTie.Arith.L14.fu_100 = TM.Arith.Data.t14_100.units := rfl
+theorem tie_t101 : TM.FileTie.Arith.L14.fu_101 = TM.Arith.Data.t14_101.units := rfl
+theorem tie_t102 : TM.FileTie.Arith.L14.fu_102 = TM.Arith.Data.t14_102.units := rfl
+theorem tie_t103 : TM.FileTie.Arith.L14.fu_103 = TM.Arith.Data.t14_103.units := rfl
+theorem tie_t104 : TM.FileTie.Arith.L14.fu_104 = TM.Arith.Data.t14_104.units := rfl
+theorem tie_t105 : TM.FileTie.Arith.L14.fu_105 = TM.Arith.Data.t14_105.units := rfl
+theorem tie_t106 : TM.FileTie.Arith.L14.fu_106 = TM.Arith.Data.t14_106.units := rfl
+theorem tie_t107 : TM.FileTie.Arith.L14.fu_107 = TM.Arith.Data.t14_107.units := rfl
+theorem tie_t108 : TM.FileTie.Arith.L14.fu_108 = TM.Arith.Data.t14_108.units := rfl
+theorem tie_t109 : TM.FileTie.Arith.L14.fu_109 = TM.Arith.Data.t14_109.units := rfl
+theorem tie_t110 : TM.FileTie.Arith.L14.fu_110 = TM.Arith.Data.t14_110.units := rfl
+theorem tie_t111 : TM.FileTie.Arith.L14.fu_111 = TM.Arith.Data.t14_111.units := rfl
+theorem tie_t112 : TM.FileTie.Arith.L14.fu_112 = TM.Arith.Data.t14_112.units := rfl
+theorem tie_t113 : TM.FileTie.Arith.L14.fu_113 = TM.Arith.Data.t14_113.units := rfl
+theorem tie_t114 : TM.FileTie.Arith.L14.fu_114 = TM.Arith.Data.t14_114.units := rfl
+theorem tie_t115 : TM.FileTie.Arith.L14.fu_115 = TM.Arith.Data.t14_115.units := rfl
+theorem tie_t116 : TM.FileTie.Arith.L14.fu_116 = TM.Arith.Data.t14_116.units := rfl
+theorem tie_t117 : TM.FileTie.Arith.L14.fu_117 = TM.Arith.Data.t14_117.units := rfl
+theorem tie_t118 : TM.FileTie.Arith.L14.fu_118 = TM.Arith.Data.t14_118.units := rfl
+theorem tie_t119 : TM.FileTie.Arith.L14.fu_119 = TM.Arith.Data.t14_119.units := rfl
+theorem tie_t120 : TM.FileTie.Arith.L14.fu_120 = TM.Arith.Data.t14_120.units := rfl
+theorem tie_t121 : TM.FileTie.Arith.L14.fu_121 = TM.Arith.Data.t14_121.units := rfl
+theorem tie_t122 : TM.FileTie.Arith.L14.fu_122 = TM.Arith.Data.t14_122.units := rfl
+theorem tie_t123 : TM.FileTie.Arith.L14.fu_123 = TM.Arith.Data.t14_123.units := rfl
+theorem tie_t124 : TM.FileTie.Arith.L14.fu_124 = TM.Arith.Data.t14_124.units := rfl
+theorem tie_t125 : TM.FileTie.Arith.L14.fu_125 = TM.Arith.Data.t14_125.units := rfl
+theorem tie_t126 : TM.FileTie.Arith.L14.fu_126 = TM.Arith.Data.t14_126.units := rfl
+theorem tie_t127 : TM.FileTie.Arith.L14.fu_127 = TM.Arith.Data.t14_127.units := rfl
+theorem tie_t128 : TM.FileTie.Arith.L14.fu_128 = TM.Arith.Data.t14_128.units := rfl
+theorem tie_t129 : TM.FileTie.Arith.L14.fu_129 = TM.Arith.Data.t14_129.units := rfl
+theorem tie_t130 : TM.FileTie.Arith.L14.fu_130 = TM.Arith.Data.t14_130.units := rfl
+theorem tie_t131 : TM.FileTie.Arith.L14.fu_131 = TM.Arith.Data.t14_131.units := rfl
+theorem tie_t132 : TM.FileTie.Arith.L14.fu_132 = TM.Arith.Data.t14_132.units := rfl
+theorem tie_t133 : TM.FileTie.Arith.L14.fu_133 = TM.Arith.Data.t14_133.units := rfl
+theorem tie_t134 : TM.FileTie.Arith.L14.fu_134 = TM.Arith.Data.t14_134.units := rfl
+theorem tie_t135 : TM.FileTie.Arith.L14.fu_135 = TM.Arith.Data.t14_135.units := rfl
+theorem tie_t136 : TM.FileTie.Arith.L14.fu_136 = TM.Arith.Data.t14_136.units := rfl
+theorem tie_t137 : TM.FileTie.Arith.L14.fu_137 = TM.Arith.Data.t14_137.units := rfl
+theorem tie_t138 : TM.FileTie.Arith.L14.fu_138 = TM.Arith.Data.t14_138.units := rfl
+theorem tie_t139 : TM.FileTie.Arith.L14.fu_139 = TM.Arith.Data.t14_139.units := rfl
+theorem tie_t140 : TM.FileTie.Arith.L14.fu_140 = TM.Arith.Data.t14_140.units := rfl
+theorem tie_t141 : TM.FileTie.Arith.L14.fu_141 = TM.Arith.Data.t14_141.units := rfl
+theorem tie_t142 : TM.FileTie.Arith.L14.fu_142 = TM.Arith.Data.t14_142.units := rfl
+theorem tie_t143 : TM.FileTie.Arith.L14.fu_143 = TM.Arith.Data.t14_143.units := rfl
+theorem tie_t144 : TM.FileTie.Arith.L14.fu_144 = TM.Arith.Data.t14_144.units := rfl
+theorem tie_t145 : TM.FileTie.Arith.L14.fu_145 = TM.Arith.Data.t14_145.units := rfl
+theorem tie_t146 : TM.FileTie.Arith.L14.fu_146 = TM.Arith.Data.t14_146.units := rfl
+theorem tie_t147 : TM.FileTie.Arith.L14.fu_147 = TM.Arith.Data.t14_147.units := rfl
+theorem tie_t148 : TM.FileTie.Arith.L14.fu_148 = TM.Arith.Data.t14_148.units := rfl
+theorem tie_t149 : TM.FileTie.Arith.L14.fu_149 = TM.Arith.Data.t14_149.units := rfl
+theorem tie_t150 : TM.FileTie.Arith.L14.fu_150 = TM.Arith.Data.t14_150.units := rfl
+theorem tie_t151 : TM.FileTie.Arith.L14.fu_151 = TM.Arith.Data.t14_151.units := rfl
+theorem tie_t152 : TM.FileTie.Arith.L14.fu_152 = TM.Arith.Data.t14_152.units := rfl
+theorem tie_t153 : TM.FileTie.Arith.L14.fu_153 = TM.Arith.Data.t14_153.units := rfl
+theorem tie_t154 : TM.FileTie.Arith.L14.fu_154 = TM.Arith.Data.t14_154.units := rfl
+theorem tie_t155 : TM.FileTie.Arith.L14.fu_155 = TM.Arith.Data.t14_155.units := rfl
+theorem tie_t156 : TM.FileTie.Arith.L14.fu_156 = TM.Arith.Data.t14_156.units := rfl
+theorem tie_t157 : TM.FileTie.Arith.L14.fu_157 = TM.Arith.Data.t14_157.units := rfl
+theorem tie_t158 : TM.FileTie.Arith.L14.fu_158 = TM.Arith.Data.t14_158.units := rfl
+theorem tie_t159 : TM.FileTie.Arith.L14.fu_159 = TM.Arith.Data.t14_159.units := rfl
+theorem tie_t160 : TM.FileTie.Arith.L14.fu_160 = TM.Arith.Data.t14_160.units := rfl
+theorem tie_t161 : TM.FileTie.Arith.L14.fu_161 = TM.Arith.Data.t14_161.units := rfl
+theorem tie_t162 : TM.FileTie.Arith.L14.fu_162 = TM.Arith.Data.t14_162.units := rfl
+theorem tie_t163 : TM.FileTie.Arith.L14.fu_163 = TM.Arith.Data.t14_163.units := rfl
+theorem tie_t164 : TM.FileTie.Arith.L14.fu_164 = TM.Arith.Data.t14_164.units := rfl
+theorem tie_t165 : TM.FileTie.Arith.L14.fu_165 = TM.Arith.Data.t14_165.units := rfl
+theorem tie_t166 : TM.FileTie.Arith.L14.fu_166 = TM.Arith.Data.t14_166.units := rfl
+theorem tie_t167 : TM.FileTie.Arith.L14.fu_167 = TM.Arith.Data.t14_167.units := rfl
+theorem tie_t168 : TM.FileTie.Arith.L14.fu_168 = TM.Arith.Data.t14_168.units := rfl
+theorem tie_t169 : TM.FileTie.Arith.L14.fu_169 = TM.Arith.Data.t14_169.units := rfl
+theorem tie_t170 : TM.FileTie.Arith.L14.fu_170 = TM.Arith.Data.t14_170.units := rfl
+theorem tie_t171 : TM.FileTie.Arith.L14.fu_171 = TM.Arith.Data.t14_171.units := rfl
+theorem tie_t172 : TM.FileTie.Arith.L14.fu_172 = TM.Arith.Data.t14_172.units := rfl
+theorem tie_t173 : TM.FileTie.Arith.L14.fu_173 = TM.Arith.Data.t14_173.units := rfl
+theorem tie_t174 : TM.FileTie.Arith.L14.fu_174 = TM.Arith.Data.t14_174.units := rfl
+theorem tie_t175 : TM.FileTie.Arith.L14.fu_175 = TM.Arith.Data.t14_175.units := rfl
+theorem tie_t176 : TM.FileTie.Arith.L14.fu_176 = TM.Arith.Data.t14_176.units := rfl
+theorem tie_t177 : TM.FileTie.Arith.L14.fu_177 = TM.Arith.Data.t14_177.units := rfl
+theorem tie_t178 : TM.FileTie.Arith.L14.fu_178 = TM.Arith.Data.t14_178.units := rfl
+theorem tie_t179 : TM.FileTie.Arith.L14.fu_179 = TM.Arith.Data.t14_179.units := rfl
+theorem tie_t180 : TM.FileTie.Arith.L14.fu_180 = TM.Arith.Data.t14_180.units := rfl
+theorem tie_t181 : TM.FileTie.Arith.L14.fu_181 = TM.Arith.Data.t14_181.units := rfl
+theorem tie_t182 : TM.FileTie.Arith.L14.fu_182 = TM.Arith.Data.t14_182.units := rfl
+theorem tie_t183 : TM.FileTie.Arith.L14.fu_183 = TM.Arith.Data.t14_183.units := rfl
+theorem tie_t184 : TM.FileTie.Arith.L14.fu_184 = TM.Arith.Data.t14_184.units := rfl
+theorem tie_t185 : TM.FileTie.Arith.L14.fu_185 = TM.Arith.Data.t14_185.units := rfl
+theorem tie_t186 : TM.FileTie.Arith.L14.fu_186 = TM.Arith.Data.t14_186.units := rfl
+theorem tie_t187 : TM.FileTie.Arith.L14.fu_187 = TM.Arith.Data.t14_187.units := rfl
+theorem tie_t188 : TM.FileTie.Arith.L14.fu_188 = TM.Arith.Data.t14_188.units := rfl
+theorem tie_t189 : TM.FileTie.Arith.L14.fu_189 = TM.Arith.Data.t14_189.units := rfl
+theorem tie_t190 : TM.FileTie.Arith.L14.fu_190 = TM.Arith.Data.t14_190.units := rfl
+theorem tie_t191 : TM.FileTie.Arith.L14.fu_191 = TM.Arith.Data.t14_191.units := rfl
+theorem tie_t192 : TM.FileTie.Arith.L14.fu_192 = TM.Arith.Data.t14_192.units := rfl
+theorem tie_t193 : TM.FileTie.Arith.L14.fu_193 = TM.Arith.Data.t14_193.units := rfl
+theorem tie_t194 : TM.FileTie.Arith.L14.fu_194 = TM.Arith.Data.t14_194.units := rfl
+theorem tie_t195 : TM.FileTie.Arith.L14.fu_195 = TM.Arith.Data.t14_195.units := rfl
+theorem tie_tables : TM.FileTie.Arith.L14.tables = TM.Arith.Data.tables14.map RampT.units := rfl
+theorem tie_layer : TM.FileTie.Arith.L14.units = TM.Arith.Data.units14 := by
+  unfold TM.FileTie.Arith.L14.units TM.Arith.Data.units14
+  rw [tie_tables, List.flatMap_def]
+
+end TM.FileTie.Tie14
+
+#print axioms TM.FileTie.Tie14.tie_t0
+#print axioms TM.FileTie.Tie14.tie_t195
+#print axioms TM.FileTie.Tie14.tie_tables
+#print axioms TM.FileTie.Tie14.tie_layer

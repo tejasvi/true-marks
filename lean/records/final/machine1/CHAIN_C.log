@@ -1,0 +1,4 @@
+LEAN_PAR replay start 2027-01-01T12:49:59Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 0; at most 60 at once, caps adding up to at most 600 GiB; default cap 12 GiB; second run at 40 GiB
+LEAN_PAR replay end 2027-01-01T12:49:59Z

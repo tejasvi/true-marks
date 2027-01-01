@@ -1,0 +1,89 @@
+REGIME RECORD: the regime of the integer model in the parse layers 1-9 (lemma P, part P5: RegimeAll)
+written 2027-01-01T04:48:37Z
+
+THEOREM
+  TM.Parse.Sem.regimeAll : (∀ l < 9, TM.Parse.Sem.StepExact l) → TM.Parse.Sem.RegimeAll Models.Qwen3_4B.vq
+  axioms: [propext, Classical.choice, Quot.sound] (also dataMatch_of_exact, dataStep_of_exact, stepExact_of_check,
+  stepExact_of_tries). StepExact l: at the model's row after layer l, stepI of layer l + 1 equals the model's row after
+  layer l + 1 as a rational number (the data step before rounding; dataStep_of_exact gives DataStep l).
+
+METHOD
+  Classes of the model's values (RegIv): 0; [0,1]; [-1,1]; [0,29]; [0,58]; {0,256}. Roles: scratch counts 3..17 in [0,29]
+  (cnt 8 + cnt 9 in [0,58]), slot codes [-1,1], DF/DB/DV {0,256}, every other role [0,1] (rCls_ok, from the model lemmas).
+  Column classes after layers 0..9 as bit masks, checked against the role table (RegMasks: cls0..cls9).
+  Gates: bound and divisibility by 128 per gate row from the classes before the layer; limit 32768 for AND units (up row
+  2^-11 at an anchor, mask of the up rows), 128 for every other unit; rows reading a head output column are FEAT units.
+  Rows that need more (layer 4 only, 38 rows): the 36 V1 erasures (gate -128 + 256 (fLt + fGt); ltgt_eq) and the two
+  T_OTH1 units (gate -128 / -384 + 512 (cnt 4 + cnt 5 + cnt 6 + cnt 7); cnt_ops_le and opmN <= 31) (Regime.hX4).
+  New row: sizes, changes and squares from the classes after the layer (small0..8, budget1..9), veto by the role table
+  (veto); whole numbers by StepExact.
+
+GENERATOR (run in a/)
+  python3 -I lookup/tie/gen_reg.py lean/TM/Parse/Sem/Cols.lean lookup/layers lean/TM/Parse/Data lean
+  reproduces RegMasks.lean and RegL01..RegL09.lean byte for byte; its own checks print:
+    after layer 1: squares bound 447
+    after layer 2: squares bound 497
+    after layer 3: squares bound 81249
+    after layer 4: squares bound 2440937
+    after layer 5: squares bound 2441345
+    after layer 6: squares bound 2441346
+    after layer 7: squares bound 2425868
+    after layer 8: squares bound 2425805
+    after layer 9: squares bound 3867534
+    RegL01: 11 chunks, AND units 960, head columns 1024, rows by the listed bounds 0
+    RegL02: 1 chunks, AND units 50, head columns 0, rows by the listed bounds 0
+    RegL03: 11 chunks, AND units 1906, head columns 0, rows by the listed bounds 0
+    RegL04: 5 chunks, AND units 820, head columns 0, rows by the listed bounds 38
+    RegL05: 5 chunks, AND units 811, head columns 0, rows by the listed bounds 0
+    RegL06: 5 chunks, AND units 781, head columns 0, rows by the listed bounds 0
+    RegL07: 34 chunks, AND units 5639, head columns 0, rows by the listed bounds 0
+    RegL08: 21 chunks, AND units 3318, head columns 448, rows by the listed bounds 0
+    RegL09: 21 chunks, AND units 3340, head columns 448, rows by the listed bounds 0
+  fae147dac4ea40b967595b0cdfeb012ec4344ab6371af133da111d99b6eff29b  lookup/tie/gen_reg.py
+
+MODULES (a/lean; built in this order, one Lean process per module capped at 12 GiB, nice 10; Lean 4.35.0-rc3, Mathlib c55e6e78)
+  43b63a1c64c8ed104eb5b4e772adb08511c6d2d5dd17a0e17a1720b3abec8d7f  TM/Parse/Sem/RegIv.lean
+  2f81ebfb90702e0a22cf74913168cf1b36f9ada5efd5fab4c4bd9bbc642b5ffc  TM/Parse/Sem/RegChk.lean
+  18fa06bc5b820e565b86f6a1ba2b483950fb477f68461b9431262212f2bafa15  TM/Parse/Sem/RegMasks.lean
+  ad97348bd6ca8cb62493e824356cadb650e5d2f52c5326775683f391a7e068e2  TM/Parse/Sem/RegL02.lean
+  5cb8ff2f2de77e87b4d3cbd4cfcc86b4200ed5770253c6340847bc04316aeb73  TM/Parse/Sem/RegL04.lean
+  8d828558030451750ec12da5ccd3ecd7d01ef3e2276d3d1169da300a3ca52eb2  TM/Parse/Sem/RegL03.lean
+  4e0a8693240123a9fb99345232541f99d2c2eaba3bda443573152e4c6009a38e  TM/Parse/Sem/RegL05.lean
+  63805366788851edd6b4e4545bd3faa9edb619f82252af0a6128e77bd66e7b2c  TM/Parse/Sem/RegL06.lean
+  16c8f60f4205cfb0ec318e1ba7c4b9ba24d357408ceb94701baef43cdb2426ed  TM/Parse/Sem/RegL01.lean
+  24cbcf139be7a9fe7ad96525a17a0b161e5f229b3fc064291397209c562220dc  TM/Parse/Sem/RegL07.lean
+  3ef3d25dbba815387c45d4a2623c028414c742213fb21c68dc8aff2872a91209  TM/Parse/Sem/RegL08.lean
+  2ac8d7489c0adacc6c6dba2631528117d11b81c0dfb8f0278dfe15d1affacc6c  TM/Parse/Sem/RegL09.lean
+  7e9f356470c2307f6859dc52bb1cb698d971c9df171619b8ebda76760d91bb4b  TM/Parse/Sem/StepExact.lean
+  78a845560b0cb39b74a96e2cecaf9f4f60daf5af8c897f1935dbc9f00339f1b3  TM/Parse/Sem/Regime.lean
+  8912e211306f662d047e080885babb829f65c687027e463e2eeaf2c4a4711df3  TM/Parse/Sem/RegStep.lean
+  wall times (s): RegIv 6, RegChk 4, RegMasks 76, RegL02 11, RegL04 69, RegL03 400, RegL05 226, RegL06 113, RegL01 7,
+  RegL07 484, RegL08 9, RegL09 11, StepExact 4, Regime 8, RegStep 3
+
+DEPENDENCIES AS BUILT (a/lean)
+  43aa52ebf8ce10c1692bcf38b8a7fea937415d56d92987751e5324d4caa433b7  TM/Parse/Sem/Basic.lean
+  a9411fe78305838c75fbcb0f4d09bfdb10ee3687509911053b3f555fc15cf899  TM/Parse/Sem/Model.lean
+  020e9c5bc6cc34d1fe1fbde05586ef025e5c4078bbe3520de755fc26131ac29f  TM/Parse/Sem/Model89.lean
+  ca590b29703f1e25ef591dea5d9bbcf342115df582039b70c65e5db9fa10e02b  TM/Parse/Sem/Cols.lean
+  c6406517f1b6d3703c39b0369bdc2468164b324ba642867ceb56fa3d780c68b1  TM/Parse/Sem/Target.lean
+  1c06e5baf3aa9d168e0e59dde926281eb459def8694685431e55eae94bc1c2da  TM/Parse/Sem/Tok.lean
+  fb5853d7464a872504b2970dfa81b0acef2fb5adda621e831d61b8fc66873e54  TM/Parse/Data/L01.lean
+  f2e9e57ec1fc94b8c6c993a2d42aaee4ce2b1065856d553dd8c565f3c698d761  TM/Parse/Data/L02.lean
+  ac77b94309f82df64ad2865ba958cbfd203932201befaac99cb133e12ad0c87f  TM/Parse/Data/L03.lean
+  dcd1a74f369c198f11cc0b9127b95d812cc93fcd4971aff528abb2e4f2492daa  TM/Parse/Data/L04.lean
+  99705f4ee005f269a9c4c8bf123db216b8e13bbdd32c05a519a8f8a332ac6986  TM/Parse/Data/L05.lean
+  460b995b17237b8e084227fbf3e96a844874ef5955535eeec76996bc15b9b450  TM/Parse/Data/L06.lean
+  d598e65a48f0bcbfcccb951d9ad474c8af674163668ec44a95eb0cabc3ef9581  TM/Parse/Data/L07.lean
+  2f5296faecfa33217f126668e014777e7eb44dbdc453b0c3c2f6e4a9887269dd  TM/Parse/Data/L08.lean
+  228689085688afc1dc7514a94ff5dde1adf34f86ebe4c7822a924e84f3c85e34  TM/Parse/Data/L09.lean
+  fbedff955c3dc75f0ba4236e291b4141ffd22bc7e6e0f7f2af35c3008f9800c6  TM/Parse/Sem/Chain.lean
+  36a76d2e5116fd2bf24be395963da640588943b1cff43a1b34cfe6be9341f1ab  TM/Parse/IntChain.lean
+  deefc43c55d29259e5c02f1e5ef2db8dee093e62fb1b0ee725bd612b0fad9476  TM/Parse/Sem/DataMatch.lean
+  2c9ca551e93944322da4a1eeb8cade31cc90412dad9d9da9b457725c9f244a7a  TM/Parse/Sem/DM.lean
+  5d81bd584bb893059bb49c841ffeecfba99c44ae20a5273543893c64e816f973  TM/Parse/Sem/Sums.lean
+  90bdd313fb67891be76079606dacaccc782330d1a4fa50d603cc22ec464095d9  TM/Parse/Sem/L13.lean
+  ebf58929447512f0e3857c256ba690e14a4becec89194b9afb1ff83a63f03482  TM/Parse/Sem/L3b.lean
+  ae1783c798971cc81174fba42301841adaea218455a652aad914a9ac746afcfd  TM/Parse/Sem/L47.lean
+  d21b626c9f7d6bcc0da9010413ed80057960e50da9a16a8482a4cebaa962b8e6  TM/Parse/Sem/L67.lean
+  TM/Parse/Sem/DM2.lean is imported only by RegStep.lean:
+  10b748b65435e7dcec7756b7d880705329c09660998942e3e6e23d7496d934f3  TM/Parse/Sem/DM2.lean

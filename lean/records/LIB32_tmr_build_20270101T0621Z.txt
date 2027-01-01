@@ -1,0 +1,23 @@
+Chip/Arith.lean rc 0 wall 8 s slot 1
+Chip/Form.lean rc 0 wall 4 s slot 1
+Chip/Gates.lean rc 0 wall 5 s slot 1
+Chip/Ids.lean rc 0 wall 4 s slot 1
+Chip/Raw.lean rc 0 wall 4 s slot 1
+Chip/Nodes.lean rc 0 wall 5 s slot 1
+Chip/Heads.lean rc 0 wall 4 s slot 1
+Chip/Sem.lean rc 0 wall 5 s slot 1
+Chip/Table.lean rc 0 wall 3 s slot 1
+Chip/FloatHead.lean rc 0 wall 6 s slot 1
+Chip/ArithModel.lean rc 0 wall 6 s slot 1
+Chip/Lib32.lean rc 0 wall 3 s slot 1
+Chip/LibSum.lean rc 0 wall 6 s slot 1
+Chip/LibRange.lean rc 0 wall 5 s slot 1
+Chip/LibOp.lean rc 0 wall 5 s slot 1
+TM/Lib32Bridge.lean rc 0 wall 10 s slot 1
+TM/Lib32Norm.lean rc 0 wall 42 s slot 1
+TM/MainLib32.lean rc 0 wall 5 s slot 1
+AXCHECK AxMain.lean start 2027-01-01T06:20:20Z
+'TM.main_real_core_lib32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.ok3_of_lib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.main_real_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+axcheck AxMain.lean rc 0

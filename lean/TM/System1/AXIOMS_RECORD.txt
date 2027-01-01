@@ -1,0 +1,46 @@
+System 1 of true-marks: the record build and its #print axioms lines, from one capped run.
+
+Date (date -u): the run started 2027-01-01T00:41:52Z and ended 2027-01-01T00:43:58Z.
+Toolchain: leanprover/lean4:v4.35.0-rc3, Mathlib c55e6e786f49471c72fbddbec5415808896aec1e (its prebuilt module files).
+Interface: version 1.2 (TM/INTERFACE_1_2.sha256; TM/Interface.lean 82d519d5..., TM/Q4Data.lean 7e624a7d...).
+
+Command, for every module, from the folder a/lean, one lean process at a time, each in a scope capped at 12 GiB
+(systemd-run --user --scope -p MemoryMax=12G -p MemorySwapMax=0, nice 19):
+  lean -DmaxHeartbeats=400000 -o BUILD/<module>.olean -i BUILD/<module>.ilean <module>.lean
+for the 23 modules of SYSTEM1_RECORD.sha256, in this order: NetSem/B16, NetSem/Kernel, NetSem/Bounds, NetSem/Ident,
+NetSem2/Contract, NetSem2/Contract3, NetSem2/Net2, NetSem2/Bounds2, NetSem2/Quiet2, NetSem2/Veto, Cert/Check, Cert/Sound,
+Cert/Join, Models/Qwen3_4B/P, TM/Statement, TM/System1/Line, TM/Q4Data, TM/Interface, TM/System1/Defs, TM/System1/Sound,
+TM/System1/Facts, TM/System1/Iface, TM/System1/Tests; LEAN_PATH is Mathlib and its packages, then BUILD, which held only the
+files of this run.  Then, with the same LEAN_PATH, `lean -DmaxHeartbeats=400000 AxRec.lean` on a file holding:
+  import TM.System1.Iface
+  #print axioms TM.System1.check_eq_verdict1
+  #print axioms TM.System1.iface_facts
+  #print axioms TM.System1.givens_can_hold
+  #print axioms TM.System1.iface_givens_can_hold
+  #print axioms TM.System1.sound
+  #print axioms TM.System1.sound2
+  #print axioms TM.System1.iface_sound
+  #print axioms TM.System1.definesOnce2
+  #print axioms TM.System1.byName2
+
+Result: all 23 modules exit code 0, with no error and no warning; TM/System1/Tests: 29 of 29 checks ok, all 21 kernel
+examples pass.  The complete output of lean on AxRec.lean:
+'TM.System1.check_eq_verdict1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.System1.iface_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.System1.givens_can_hold' depends on axioms: [propext, Quot.sound]
+'TM.System1.iface_givens_can_hold' depends on axioms: [propext, Quot.sound]
+'TM.System1.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.System1.sound2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.System1.iface_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM.System1.definesOnce2' depends on axioms: [propext, Quot.sound]
+'TM.System1.byName2' depends on axioms: [propext, Quot.sound]
+
+What the names are: check_eq_verdict1, on every line the interface holds System 1's checker is the arithmetic's table
+verdict1; iface_facts, the theorem that proves System1Facts parse (ifaceSystem parse) for every parse; givens_can_hold and
+iface_givens_can_hold, the givens can always hold (Made implies some environment meets every given); sound, sound2 and
+iface_sound, the soundness obligation of TM.Statement for System 1 (one parse, two parses, the interface's parse);
+definesOnce2 and byName2, the compiler's two acceptance conditions.
+
+A note on reading these lines: in Lean 4.35, #print axioms reads the axiom lists that each imported compiled file stored when
+it was compiled; every imported file of the project was compiled fresh in this run from the sources listed in
+SYSTEM1_RECORD.sha256, and Mathlib's files are those of the revision above.

@@ -1,0 +1,35 @@
+# Modules of a/lean that need more than 12 GiB, with the cap full_replay.sh gives them (GiB).
+# R1.H4B.H0 .. H31: the profile certificates of the 32 library heads (the kernel checks of the joint paper's distance-1
+# certificate; H0 was killed at 12 GiB and passes at 40 GiB, the others peak near 37 GB when compiled).
+R1.H4B.H0 40
+R1.H4B.H1 40
+R1.H4B.H2 40
+R1.H4B.H3 40
+R1.H4B.H4 40
+R1.H4B.H5 40
+R1.H4B.H6 40
+R1.H4B.H7 40
+R1.H4B.H8 40
+R1.H4B.H9 40
+R1.H4B.H10 40
+R1.H4B.H11 40
+R1.H4B.H12 40
+R1.H4B.H13 40
+R1.H4B.H14 40
+R1.H4B.H15 40
+R1.H4B.H16 40
+R1.H4B.H17 40
+R1.H4B.H18 40
+R1.H4B.H19 40
+R1.H4B.H20 40
+R1.H4B.H21 40
+R1.H4B.H22 40
+R1.H4B.H23 40
+R1.H4B.H24 40
+R1.H4B.H25 40
+R1.H4B.H26 40
+R1.H4B.H27 40
+R1.H4B.H28 40
+R1.H4B.H29 40
+R1.H4B.H30 40
+R1.H4B.H31 40

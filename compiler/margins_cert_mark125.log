@@ -1,0 +1,6 @@
+YES   support 853, Q+ 36.365962: gap >= 296.852 against every row (closest 76058); exact worst 296.852 (row 76058); vs verdicts {'NO': 315.96, 'GIVEN': 316.45}; vs mark row 320.21; vs 1.02 x any public row 296.06; mu 10625.8, off True
+NO    support 855, Q+ 36.408570: gap >= 300.319 against every row (closest 77782); exact worst 300.319 (row 77782); vs verdicts {'YES': 314.91, 'GIVEN': 316.48}; vs mark row 313.48; vs 1.02 x any public row 299.64; mu 10769.7, off True
+GIVEN support 856, Q+ 36.429856: gap >= 302.120 against every row (closest 130497); exact worst 302.120 (row 130497); vs verdicts {'YES': 314.86, 'NO': 315.95}; vs mark row 318.54; vs 1.02 x any public row 301.43; mu 10836.9, off True
+worst certified gap over the three verdicts and every row: 296.852; with any 1.02-times-public mark row: 296.056; T0 = gap / ln(2^150) = 2.847
+against the true threshold 2 ln(2^150) = 207.944 at T0 = 2: slack 88.11; against the Lean statement's needGap 128 T0 + 4 = 260 at T0 = 2: slack 36.06; the statement's T0 from the gap: (gap - 4) / 128 = 2.282
+PASS: every certified gap is at least 260.0

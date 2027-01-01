@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exact-sums"
+version = "1.0"
+description = "Switches off PyTorch's reduced-precision sums for 16-bit products in every process of vLLM"
+requires-python = ">=3.10"
+
+[project.entry-points."vllm.general_plugins"]
+exact_sums = "exact_sums:switch_off"
+
+[tool.setuptools]
+py-modules = ["exact_sums"]

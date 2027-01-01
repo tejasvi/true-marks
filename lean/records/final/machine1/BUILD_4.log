@@ -1,0 +1,60 @@
+LEAN_PAR both start 2027-01-01T10:55:00Z
+toolchain: Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+modules: 25; at most 40 at once, caps adding up to at most 300 GiB; default cap 12 GiB; second run at 40 GiB
+build TM.Parse.Axioms4 rc 0 wall 8 s cap 20G peak 6.62G
+build TM.Parse.Sem.DSall rc 0 wall 8 s cap 12G peak 6.60G
+build TM.Parse.Axioms2 rc 0 wall 8 s cap 20G peak 6.60G
+build TM.Parse.Sem.Test.P5Ax rc 0 wall 8 s cap 12G peak 6.62G
+build TM.Parse.Slot.Test.SlotTest rc 0 wall 8 s cap 12G peak 6.62G
+build TM.Parse.Sem.Test.AlphaAx rc 0 wall 9 s cap 12G peak 6.60G
+build TM.Parse.Axioms7 rc 0 wall 10 s cap 20G peak 6.65G
+build TM.Parse.Axioms5 rc 0 wall 11 s cap 20G peak 6.60G
+build TM.Parse.Axioms6 rc 0 wall 11 s cap 20G peak 6.62G
+build TM.Parse.Test.HeadPlanted rc 0 wall 12 s cap 12G peak 6.67G
+build TM.MainLib32 rc 0 wall 12 s cap 12G peak 8.04G
+build TM.Parse.Axioms3 rc 0 wall 12 s cap 20G peak 6.54G
+build TM.Parse.Test.NumsT rc 0 wall 13 s cap 12G peak 6.56G
+build TM.Parse.Test.L02bad rc 0 wall 14 s cap 12G peak 6.54G
+build TM.Parse.Sem.Test.L17 rc 0 wall 18 s cap 12G peak 6.61G
+replay TM.Parse.Slot.Test.SlotTest rc 0 wall 17 s cap 12G peak 6.09G
+replay TM.Parse.Axioms4 rc 0 wall 18 s cap 20G peak 6.09G
+build TM.Parse.Test.BlockPlanted rc 0 wall 14 s cap 12G peak 6.83G
+replay TM.Parse.Axioms2 rc 0 wall 20 s cap 20G peak 6.07G
+replay TM.Parse.Test.NumsT rc 0 wall 16 s cap 12G peak 6.04G
+replay TM.Parse.Axioms7 rc 0 wall 21 s cap 20G peak 6.14G
+replay TM.Parse.Test.L02bad rc 0 wall 19 s cap 12G peak 6.01G
+replay TM.Parse.Sem.DSall rc 0 wall 27 s cap 12G peak 6.09G
+replay TM.Parse.Sem.Test.P5Ax rc 0 wall 28 s cap 12G peak 6.11G
+build TM.Parse.Axioms1 rc 0 wall 9 s cap 20G peak 6.56G
+replay TM.Parse.Sem.Test.AlphaAx rc 0 wall 28 s cap 12G peak 6.10G
+replay TM.Parse.Axioms5 rc 0 wall 27 s cap 20G peak 6.10G
+replay TM.Parse.Sem.Test.L17 rc 0 wall 24 s cap 12G peak 6.01G
+replay TM.Parse.Axioms6 rc 0 wall 31 s cap 20G peak 6.11G
+replay TM.Parse.Axioms3 rc 0 wall 29 s cap 20G peak 6.03G
+replay TM.MainLib32 rc 0 wall 31 s cap 12G peak 7.51G
+build TM.Parse.Sem.Test.TargetEval rc 0 wall 44 s cap 12G peak 6.80G
+replay TM.Parse.Test.HeadPlanted rc 0 wall 34 s cap 12G peak 6.16G
+build TM.System1.Tests rc 0 wall 48 s cap 12G peak 6.57G
+replay TM.Parse.Test.BlockPlanted rc 0 wall 29 s cap 12G peak 6.32G
+replay TM.Parse.Axioms1 rc 0 wall 21 s cap 20G peak 6.04G
+replay TM.System1.Tests rc 0 wall 16 s cap 12G peak 6.02G
+replay TM.Parse.Sem.Test.TargetEval rc 0 wall 25 s cap 12G peak 6.01G
+build TM.Parse.Test.Q1a rc 0 wall 88 s cap 12G peak 8.26G
+replay TM.Parse.Test.Q1a rc 0 wall 34 s cap 12G peak 7.45G
+build TM.Parse.G1.Data rc 0 wall 134 s cap 12G peak 7.95G
+build TM.Parse.G1.DataChk rc 0 wall 12 s cap 12G peak 6.94G
+replay TM.Parse.G1.Data rc 0 wall 16 s cap 12G peak 6.06G
+build TM.Parse.G1.Feats rc 0 wall 20 s cap 12G peak 7.98G
+replay TM.Parse.G1.DataChk rc 0 wall 19 s cap 12G peak 6.43G
+replay TM.Parse.G1.Feats rc 0 wall 25 s cap 12G peak 7.47G
+build TM.Parse.G1.Units rc 0 wall 554 s cap 12G peak 11.17G
+build TM.Parse.G1.Own rc 0 wall 699 s cap 12G peak 7.76G
+replay TM.Parse.G1.Units rc 0 wall 528 s cap 12G peak 10.64G
+replay TM.Parse.G1.Own rc 0 wall 795 s cap 12G peak 7.03G
+build: modules 25, rc 0: 25, not 0 or skipped: 0
+build failed or skipped: none
+build ran with more than 12 GiB: TM.Parse.Axioms4 (20G) TM.Parse.Axioms2 (20G) TM.Parse.Axioms7 (20G) TM.Parse.Axioms5 (20G) TM.Parse.Axioms6 (20G) TM.Parse.Axioms3 (20G) TM.Parse.Axioms1 (20G)
+replay: modules 25, rc 0: 25, not 0 or skipped: 0
+replay failed or skipped: none
+replay ran with more than 12 GiB: TM.Parse.Axioms4 (20G) TM.Parse.Axioms2 (20G) TM.Parse.Axioms7 (20G) TM.Parse.Axioms5 (20G) TM.Parse.Axioms6 (20G) TM.Parse.Axioms3 (20G) TM.Parse.Axioms1 (20G)
+LEAN_PAR both end 2027-01-01T11:22:10Z

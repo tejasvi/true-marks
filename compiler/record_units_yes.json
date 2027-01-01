@@ -1,0 +1,72 @@
+{
+ "c10_at_yes": "197/64",
+ "m_on": "51/8796093022208",
+ "code_on": "51/562949953421312",
+ "W_m": "72057594037927936",
+ "W_c": "9007199254740992",
+ "m_term_on": "417792",
+ "code_term_on": "816",
+ "units": {
+  "F": {
+   "w_const": [
+    "-136192"
+   ],
+   "on_gate": "208"
+  },
+  "P": {
+   "w_const": [
+    "-136192"
+   ],
+   "on_gate": "208"
+  },
+  "N": {
+   "w_const": [
+    "-136192"
+   ],
+   "on_gate": "208"
+  },
+  "D": {
+   "w_const": [
+    "-136192"
+   ],
+   "on_gate": "208"
+  }
+ },
+ "cases_checked": 14,
+ "bounds": {
+  "F": {
+   "after_ordinary_or_verdict": -197414.74054263355,
+   "at_a_mark": -2101345.5428162212
+  },
+  "P": {
+   "after_ordinary_or_verdict": -197414.74054263355,
+   "at_a_mark": -2101345.5428162212
+  },
+  "N": {
+   "after_ordinary_or_verdict": -158086.6518133474,
+   "at_a_mark": -2088981.6865079752
+  },
+  "D": {
+   "after_ordinary_or_verdict": -197414.74054263355,
+   "at_a_mark": -2101345.5428162212
+  }
+ },
+ "up": "197/65536",
+ "codes": {
+  "F": "5/4096",
+  "P": "5/4096",
+  "N": "-5/4096",
+  "D": "5/4096"
+ },
+ "record_ll": {
+  "xhat_name": "127/2048",
+  "xhat_found": "127/2048",
+  "xhat_digit": "127/2048",
+  "xhat_c10": "197/64",
+  "key_content_raw": "127/128"
+ },
+ "garbage": {
+  "m_after_ordinary_over_m_on": 0.33738536540301484,
+  "code_after_other_over_code_on": 48.008653366031794
+ }
+}
